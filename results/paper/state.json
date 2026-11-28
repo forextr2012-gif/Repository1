@@ -1,0 +1,13 @@
+{
+ "cash": 100000.0,
+ "positions": {},
+ "last_funding_ts": {},
+ "equity_peak": 100000.0,
+ "halted": false,
+ "started": "2026-11-28T20:06:00.237743+00:00",
+ "realized": {
+  "funding": 0.0,
+  "fees": 0.0,
+  "slippage": 0.0
+ }
+}

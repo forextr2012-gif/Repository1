@@ -1,0 +1,8 @@
+data/raw/
+data/parquet/
+logs/
+__pycache__/
+*.pyc
+.pytest_cache/
+results/live_scan/*.parquet
+config/LIVE_AUTHORIZATION

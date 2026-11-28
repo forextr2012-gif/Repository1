@@ -1,0 +1,4791 @@
+{
+ "dvol_1d/deribit/BTC": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 2,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "1 days 00:00:00",
+   "modal_step": "1 days 00:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1094,
+  "start": "2023-12-01 00:00:00"
+ },
+ "dvol_1d/deribit/ETH": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "1 days 00:00:00",
+   "modal_step": "1 days 00:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1094,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/binance/ADA": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/binance/APT": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/binance/ARB": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/binance/ATOM": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/binance/AVAX": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/binance/BCH": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/binance/BNB": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/binance/BTC": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/binance/DOGE": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/binance/DOT": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/binance/ETH": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/binance/FIL": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/binance/LINK": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/binance/LTC": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/binance/NEAR": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/binance/SOL": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/binance/SUI": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/binance/TRX": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/binance/XRP": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/bitget/ADA": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 268,
+  "start": "2026-08-31 00:00:00"
+ },
+ "funding/bitget/APT": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 268,
+  "start": "2026-08-31 00:00:00"
+ },
+ "funding/bitget/ARB": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 268,
+  "start": "2026-08-31 00:00:00"
+ },
+ "funding/bitget/ATOM": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 268,
+  "start": "2026-08-31 00:00:00"
+ },
+ "funding/bitget/AVAX": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 268,
+  "start": "2026-08-31 00:00:00"
+ },
+ "funding/bitget/BCH": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 268,
+  "start": "2026-08-31 00:00:00"
+ },
+ "funding/bitget/BNB": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 268,
+  "start": "2026-08-31 00:00:00"
+ },
+ "funding/bitget/BTC": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 268,
+  "start": "2026-08-31 00:00:00"
+ },
+ "funding/bitget/DOGE": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 268,
+  "start": "2026-08-31 00:00:00"
+ },
+ "funding/bitget/DOT": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 268,
+  "start": "2026-08-31 00:00:00"
+ },
+ "funding/bitget/ETH": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 268,
+  "start": "2026-08-31 00:00:00"
+ },
+ "funding/bitget/FIL": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 268,
+  "start": "2026-08-31 00:00:00"
+ },
+ "funding/bitget/LINK": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 268,
+  "start": "2026-08-31 00:00:00"
+ },
+ "funding/bitget/LTC": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 268,
+  "start": "2026-08-31 00:00:00"
+ },
+ "funding/bitget/NEAR": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 268,
+  "start": "2026-08-31 00:00:00"
+ },
+ "funding/bitget/OP": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 268,
+  "start": "2026-08-31 00:00:00"
+ },
+ "funding/bitget/SOL": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 268,
+  "start": "2026-08-31 00:00:00"
+ },
+ "funding/bitget/SUI": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 268,
+  "start": "2026-08-31 00:00:00"
+ },
+ "funding/bitget/TRX": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 268,
+  "start": "2026-08-31 00:00:00"
+ },
+ "funding/bitget/XRP": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 268,
+  "start": "2026-08-31 00:00:00"
+ },
+ "funding/deribit/BTC": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 01:00:00"
+ },
+ "funding/deribit/ETH": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 01:00:00"
+ },
+ "funding/gate/ADA": {
+  "end": "2026-11-27 16:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 534,
+  "start": "2026-06-03 00:00:00"
+ },
+ "funding/gate/APT": {
+  "end": "2026-11-27 16:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 534,
+  "start": "2026-06-03 00:00:00"
+ },
+ "funding/gate/ARB": {
+  "end": "2026-11-27 16:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 534,
+  "start": "2026-06-03 00:00:00"
+ },
+ "funding/gate/ATOM": {
+  "end": "2026-11-27 16:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 534,
+  "start": "2026-06-03 00:00:00"
+ },
+ "funding/gate/AVAX": {
+  "end": "2026-11-27 16:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 534,
+  "start": "2026-06-03 00:00:00"
+ },
+ "funding/gate/BCH": {
+  "end": "2026-11-27 16:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 534,
+  "start": "2026-06-03 00:00:00"
+ },
+ "funding/gate/BNB": {
+  "end": "2026-11-27 16:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 534,
+  "start": "2026-06-03 00:00:00"
+ },
+ "funding/gate/BTC": {
+  "end": "2026-11-27 16:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 534,
+  "start": "2026-06-03 00:00:00"
+ },
+ "funding/gate/DOGE": {
+  "end": "2026-11-27 16:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 534,
+  "start": "2026-06-03 00:00:00"
+ },
+ "funding/gate/DOT": {
+  "end": "2026-11-27 16:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 534,
+  "start": "2026-06-03 00:00:00"
+ },
+ "funding/gate/ETH": {
+  "end": "2026-11-27 16:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 534,
+  "start": "2026-06-03 00:00:00"
+ },
+ "funding/gate/FIL": {
+  "end": "2026-11-27 16:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 534,
+  "start": "2026-06-03 00:00:00"
+ },
+ "funding/gate/LINK": {
+  "end": "2026-11-27 16:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 534,
+  "start": "2026-06-03 00:00:00"
+ },
+ "funding/gate/LTC": {
+  "end": "2026-11-27 16:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 534,
+  "start": "2026-06-03 00:00:00"
+ },
+ "funding/gate/NEAR": {
+  "end": "2026-11-27 16:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 534,
+  "start": "2026-06-03 00:00:00"
+ },
+ "funding/gate/OP": {
+  "end": "2026-11-27 16:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 534,
+  "start": "2026-06-03 00:00:00"
+ },
+ "funding/gate/SOL": {
+  "end": "2026-11-27 16:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 534,
+  "start": "2026-06-03 00:00:00"
+ },
+ "funding/gate/SUI": {
+  "end": "2026-11-27 16:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 534,
+  "start": "2026-06-03 00:00:00"
+ },
+ "funding/gate/TRX": {
+  "end": "2026-11-27 16:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 534,
+  "start": "2026-06-03 00:00:00"
+ },
+ "funding/gate/XRP": {
+  "end": "2026-11-27 16:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 534,
+  "start": "2026-06-03 00:00:00"
+ },
+ "funding/hyperliquid/ADA": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "0 days 02:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 26231,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/hyperliquid/APT": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "0 days 02:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 26231,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/hyperliquid/ARB": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "0 days 02:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 26231,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/hyperliquid/ATOM": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "0 days 02:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 26231,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/hyperliquid/AVAX": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "0 days 02:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 26231,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/hyperliquid/BCH": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "0 days 02:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 26231,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/hyperliquid/BNB": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "0 days 02:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 26231,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/hyperliquid/BTC": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "0 days 02:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 26231,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/hyperliquid/DOGE": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "0 days 02:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 26231,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/hyperliquid/DOT": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "0 days 02:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 26231,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/hyperliquid/ETH": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "0 days 02:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 26231,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/hyperliquid/FIL": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "0 days 02:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 26231,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/hyperliquid/LINK": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "0 days 02:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 26231,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/hyperliquid/LTC": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "0 days 02:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 26231,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/hyperliquid/NEAR": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "0 days 02:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 26231,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/hyperliquid/OP": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "0 days 02:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 26231,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/hyperliquid/SOL": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "0 days 02:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 26231,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/hyperliquid/SUI": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "0 days 02:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 26231,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/hyperliquid/TRX": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "0 days 02:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 26231,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/hyperliquid/XRP": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "0 days 02:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 26231,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/kucoin/ADA": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 541,
+  "start": "2026-06-01 00:00:00"
+ },
+ "funding/kucoin/APT": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 541,
+  "start": "2026-06-01 00:00:00"
+ },
+ "funding/kucoin/ARB": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 541,
+  "start": "2026-06-01 00:00:00"
+ },
+ "funding/kucoin/ATOM": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 541,
+  "start": "2026-06-01 00:00:00"
+ },
+ "funding/kucoin/AVAX": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 541,
+  "start": "2026-06-01 00:00:00"
+ },
+ "funding/kucoin/BCH": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 541,
+  "start": "2026-06-01 00:00:00"
+ },
+ "funding/kucoin/BNB": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 541,
+  "start": "2026-06-01 00:00:00"
+ },
+ "funding/kucoin/BTC": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 541,
+  "start": "2026-06-01 00:00:00"
+ },
+ "funding/kucoin/DOGE": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 541,
+  "start": "2026-06-01 00:00:00"
+ },
+ "funding/kucoin/DOT": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 541,
+  "start": "2026-06-01 00:00:00"
+ },
+ "funding/kucoin/FIL": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 541,
+  "start": "2026-06-01 00:00:00"
+ },
+ "funding/kucoin/LINK": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 541,
+  "start": "2026-06-01 00:00:00"
+ },
+ "funding/kucoin/LTC": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 541,
+  "start": "2026-06-01 00:00:00"
+ },
+ "funding/kucoin/NEAR": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 541,
+  "start": "2026-06-01 00:00:00"
+ },
+ "funding/kucoin/OP": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 541,
+  "start": "2026-06-01 00:00:00"
+ },
+ "funding/kucoin/SOL": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 541,
+  "start": "2026-06-01 00:00:00"
+ },
+ "funding/kucoin/SUI": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 541,
+  "start": "2026-06-01 00:00:00"
+ },
+ "funding/kucoin/TRX": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "13 days 12:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 551,
+  "start": "2026-06-01 00:00:00"
+ },
+ "funding/kucoin/XRP": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 541,
+  "start": "2026-06-01 00:00:00"
+ },
+ "funding/mexc/ADA": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 1616,
+  "start": "2025-06-07 16:00:00"
+ },
+ "funding/mexc/APT": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 1616,
+  "start": "2025-06-07 16:00:00"
+ },
+ "funding/mexc/ARB": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 1616,
+  "start": "2025-06-07 16:00:00"
+ },
+ "funding/mexc/ATOM": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 1616,
+  "start": "2025-06-07 16:00:00"
+ },
+ "funding/mexc/AVAX": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 1616,
+  "start": "2025-06-07 16:00:00"
+ },
+ "funding/mexc/BCH": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 1616,
+  "start": "2025-06-07 16:00:00"
+ },
+ "funding/mexc/BNB": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 1616,
+  "start": "2025-06-07 16:00:00"
+ },
+ "funding/mexc/BTC": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 1616,
+  "start": "2025-06-07 16:00:00"
+ },
+ "funding/mexc/DOGE": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 1616,
+  "start": "2025-06-07 16:00:00"
+ },
+ "funding/mexc/DOT": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 1616,
+  "start": "2025-06-07 16:00:00"
+ },
+ "funding/mexc/ETH": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 1616,
+  "start": "2025-06-07 16:00:00"
+ },
+ "funding/mexc/LINK": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 1616,
+  "start": "2025-06-07 16:00:00"
+ },
+ "funding/mexc/LTC": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 1616,
+  "start": "2025-06-07 16:00:00"
+ },
+ "funding/mexc/NEAR": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 1616,
+  "start": "2025-06-07 16:00:00"
+ },
+ "funding/mexc/OP": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 1616,
+  "start": "2025-06-07 16:00:00"
+ },
+ "funding/mexc/SOL": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 1616,
+  "start": "2025-06-07 16:00:00"
+ },
+ "funding/mexc/SUI": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 1616,
+  "start": "2025-06-07 16:00:00"
+ },
+ "funding/mexc/TRX": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 1616,
+  "start": "2025-06-07 16:00:00"
+ },
+ "funding/mexc/XRP": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 1616,
+  "start": "2025-06-07 16:00:00"
+ },
+ "funding/okx/ADA": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/okx/APT": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/okx/ARB": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/okx/ATOM": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/okx/AVAX": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3357,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/okx/BCH": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/okx/BNB": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/okx/BTC": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/okx/DOGE": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/okx/DOT": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/okx/ETH": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/okx/FIL": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/okx/LINK": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/okx/LTC": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/okx/NEAR": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/okx/OP": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/okx/SOL": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/okx/SUI": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/okx/TRX": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/okx/XRP": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "ok": true
+  },
+  "rows": 3280,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_perp/ADA": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 1,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_perp/APT": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_perp/ARB": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 1,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_perp/ATOM": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_perp/AVAX": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_perp/BCH": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_perp/BNB": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_perp/BTC": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_perp/DOGE": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_perp/DOT": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_perp/ETH": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_perp/FIL": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 1,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_perp/LINK": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_perp/LTC": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_perp/NEAR": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_perp/OP": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 1,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_perp/SOL": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_perp/SUI": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_perp/TRX": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_perp/XRP": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_spot/ADA": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 1,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_spot/APT": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_spot/ARB": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 1,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_spot/ATOM": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_spot/AVAX": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_spot/BCH": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_spot/BNB": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_spot/BTC": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_spot/DOGE": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_spot/DOT": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_spot/ETH": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_spot/FIL": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 1,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_spot/LINK": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_spot/LTC": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_spot/NEAR": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_spot/OP": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 1,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_spot/SOL": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_spot/SUI": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_spot/TRX": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/binance_spot/XRP": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-23FEB24": {
+  "end": "2024-02-23 00:00:00",
+  "expiry": "2024-02-23 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1337,
+  "start": "2023-12-29 08:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-24APR26": {
+  "end": "2026-04-24 00:00:00",
+  "expiry": "2026-04-24 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1337,
+  "start": "2026-02-27 08:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-25APR25": {
+  "end": "2025-04-25 00:00:00",
+  "expiry": "2025-04-25 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1337,
+  "start": "2025-02-28 08:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-25DEC26": {
+  "end": "2026-11-28 00:00:00",
+  "expiry": "2026-12-25 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4153,
+  "start": "2026-06-08 00:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-25JUL25": {
+  "end": "2025-07-25 00:00:00",
+  "expiry": "2025-07-25 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1337,
+  "start": "2025-05-30 08:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-25OCT24": {
+  "end": "2024-10-25 00:00:00",
+  "expiry": "2024-10-25 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1337,
+  "start": "2024-08-30 08:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-25SEP26": {
+  "end": "2026-09-25 00:00:00",
+  "expiry": "2026-09-25 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2026-03-09 00:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-26APR24": {
+  "end": "2024-04-26 00:00:00",
+  "expiry": "2024-04-26 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1505,
+  "start": "2024-02-23 08:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-26DEC25": {
+  "end": "2025-12-26 00:00:00",
+  "expiry": "2025-12-26 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2025-06-09 00:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-26FEB27": {
+  "end": "2026-11-28 00:00:00",
+  "expiry": "2027-02-26 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 41,
+  "start": "2026-11-26 08:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-26JAN24": {
+  "end": "2024-01-26 00:00:00",
+  "expiry": "2024-01-26 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1504,
+  "start": "2023-11-24 09:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-26JUL24": {
+  "end": "2024-07-26 00:00:00",
+  "expiry": "2024-07-26 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1337,
+  "start": "2024-05-31 08:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-26JUN26": {
+  "end": "2026-06-26 00:00:00",
+  "expiry": "2026-06-26 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2025-12-08 00:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-26MAR27": {
+  "end": "2026-11-28 00:00:00",
+  "expiry": "2027-03-26 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1969,
+  "start": "2026-09-07 00:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-26SEP25": {
+  "end": "2025-09-26 00:00:00",
+  "expiry": "2025-09-26 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2025-03-10 00:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-27DEC24": {
+  "end": "2024-12-27 00:00:00",
+  "expiry": "2024-12-27 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2024-06-10 00:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-27FEB26": {
+  "end": "2026-02-27 00:00:00",
+  "expiry": "2026-02-27 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1505,
+  "start": "2025-12-26 08:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-27JUN25": {
+  "end": "2025-06-27 00:00:00",
+  "expiry": "2025-06-27 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2024-12-09 00:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-27MAR26": {
+  "end": "2026-03-27 00:00:00",
+  "expiry": "2026-03-27 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2025-09-08 00:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-27NOV26": {
+  "end": "2026-11-27 00:00:00",
+  "expiry": "2026-11-27 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 2201,
+  "start": "2026-08-27 08:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-27SEP24": {
+  "end": "2024-09-27 00:00:00",
+  "expiry": "2024-09-27 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2024-03-11 00:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-28AUG26": {
+  "end": "2026-08-28 00:00:00",
+  "expiry": "2026-08-28 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 2201,
+  "start": "2026-05-28 08:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-28FEB25": {
+  "end": "2025-02-28 00:00:00",
+  "expiry": "2025-02-28 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1505,
+  "start": "2024-12-27 08:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-28JUN24": {
+  "end": "2024-06-28 00:00:00",
+  "expiry": "2024-06-28 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2023-12-11 00:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-28MAR25": {
+  "end": "2025-03-28 00:00:00",
+  "expiry": "2025-03-28 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2024-09-09 00:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-28NOV25": {
+  "end": "2025-11-28 00:00:00",
+  "expiry": "2025-11-28 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1505,
+  "start": "2025-09-26 08:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-29AUG25": {
+  "end": "2025-08-29 00:00:00",
+  "expiry": "2025-08-29 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1504,
+  "start": "2025-06-27 09:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-29DEC23": {
+  "end": "2023-12-29 00:00:00",
+  "expiry": "2023-12-29 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2023-06-12 00:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-29JAN27": {
+  "end": "2026-11-28 00:00:00",
+  "expiry": "2027-01-29 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 713,
+  "start": "2026-10-29 08:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-29MAR24": {
+  "end": "2024-03-29 00:00:00",
+  "expiry": "2024-03-29 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2023-09-11 00:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-29MAY26": {
+  "end": "2026-05-29 00:00:00",
+  "expiry": "2026-05-29 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1505,
+  "start": "2026-03-27 08:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-29NOV24": {
+  "end": "2024-11-29 00:00:00",
+  "expiry": "2024-11-29 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1505,
+  "start": "2024-09-27 08:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-30AUG24": {
+  "end": "2024-08-30 00:00:00",
+  "expiry": "2024-08-30 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1505,
+  "start": "2024-06-28 08:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-30JAN26": {
+  "end": "2026-01-30 00:00:00",
+  "expiry": "2026-01-30 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1505,
+  "start": "2025-11-28 08:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-30MAY25": {
+  "end": "2025-05-30 00:00:00",
+  "expiry": "2025-05-30 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1505,
+  "start": "2025-03-28 08:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-30OCT26": {
+  "end": "2026-10-30 00:00:00",
+  "expiry": "2026-10-30 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 2201,
+  "start": "2026-07-30 08:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-31JAN25": {
+  "end": "2025-01-31 00:00:00",
+  "expiry": "2025-01-31 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1505,
+  "start": "2024-11-29 08:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-31JUL26": {
+  "end": "2026-07-31 00:00:00",
+  "expiry": "2026-07-31 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 2073,
+  "start": "2026-05-05 16:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-31MAY24": {
+  "end": "2024-05-31 00:00:00",
+  "expiry": "2024-05-31 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1505,
+  "start": "2024-03-29 08:00:00"
+ },
+ "kline_1h/deribit_fut/BTC-31OCT25": {
+  "end": "2025-10-31 00:00:00",
+  "expiry": "2025-10-31 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1505,
+  "start": "2025-08-29 08:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-23FEB24": {
+  "end": "2024-02-23 00:00:00",
+  "expiry": "2024-02-23 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1337,
+  "start": "2023-12-29 08:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-24APR26": {
+  "end": "2026-04-24 00:00:00",
+  "expiry": "2026-04-24 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1337,
+  "start": "2026-02-27 08:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-25APR25": {
+  "end": "2025-04-25 00:00:00",
+  "expiry": "2025-04-25 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1337,
+  "start": "2025-02-28 08:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-25DEC26": {
+  "end": "2026-11-28 00:00:00",
+  "expiry": "2026-12-25 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4153,
+  "start": "2026-06-08 00:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-25JUL25": {
+  "end": "2025-07-25 00:00:00",
+  "expiry": "2025-07-25 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1337,
+  "start": "2025-05-30 08:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-25OCT24": {
+  "end": "2024-10-25 00:00:00",
+  "expiry": "2024-10-25 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 1,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 1,
+   "ok": false
+  },
+  "rows": 1337,
+  "start": "2024-08-30 08:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-25SEP26": {
+  "end": "2026-09-25 00:00:00",
+  "expiry": "2026-09-25 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2026-03-09 00:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-26APR24": {
+  "end": "2024-04-26 00:00:00",
+  "expiry": "2024-04-26 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1503,
+  "start": "2024-02-23 10:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-26DEC25": {
+  "end": "2025-12-26 00:00:00",
+  "expiry": "2025-12-26 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2025-06-09 00:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-26FEB27": {
+  "end": "2026-11-28 00:00:00",
+  "expiry": "2027-02-26 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 41,
+  "start": "2026-11-26 08:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-26JAN24": {
+  "end": "2024-01-26 00:00:00",
+  "expiry": "2024-01-26 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1505,
+  "start": "2023-11-24 08:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-26JUL24": {
+  "end": "2024-07-26 00:00:00",
+  "expiry": "2024-07-26 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1337,
+  "start": "2024-05-31 08:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-26JUN26": {
+  "end": "2026-06-26 00:00:00",
+  "expiry": "2026-06-26 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2025-12-08 00:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-26MAR27": {
+  "end": "2026-11-28 00:00:00",
+  "expiry": "2027-03-26 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1969,
+  "start": "2026-09-07 00:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-26SEP25": {
+  "end": "2025-09-26 00:00:00",
+  "expiry": "2025-09-26 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2025-03-10 00:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-27DEC24": {
+  "end": "2024-12-27 00:00:00",
+  "expiry": "2024-12-27 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2024-06-10 00:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-27FEB26": {
+  "end": "2026-02-27 00:00:00",
+  "expiry": "2026-02-27 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 1,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 1,
+   "ok": false
+  },
+  "rows": 1505,
+  "start": "2025-12-26 08:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-27JUN25": {
+  "end": "2025-06-27 00:00:00",
+  "expiry": "2025-06-27 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2024-12-09 00:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-27MAR26": {
+  "end": "2026-03-27 00:00:00",
+  "expiry": "2026-03-27 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2025-09-08 00:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-27NOV26": {
+  "end": "2026-11-27 00:00:00",
+  "expiry": "2026-11-27 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 2200,
+  "start": "2026-08-27 09:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-27SEP24": {
+  "end": "2024-09-27 00:00:00",
+  "expiry": "2024-09-27 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2024-03-11 00:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-28AUG26": {
+  "end": "2026-08-28 00:00:00",
+  "expiry": "2026-08-28 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 2196,
+  "start": "2026-05-28 13:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-28FEB25": {
+  "end": "2025-02-28 00:00:00",
+  "expiry": "2025-02-28 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1504,
+  "start": "2024-12-27 09:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-28JUN24": {
+  "end": "2024-06-28 00:00:00",
+  "expiry": "2024-06-28 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2023-12-11 00:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-28MAR25": {
+  "end": "2025-03-28 00:00:00",
+  "expiry": "2025-03-28 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2024-09-09 00:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-28NOV25": {
+  "end": "2025-11-28 00:00:00",
+  "expiry": "2025-11-28 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1505,
+  "start": "2025-09-26 08:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-29AUG25": {
+  "end": "2025-08-29 00:00:00",
+  "expiry": "2025-08-29 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1504,
+  "start": "2025-06-27 09:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-29DEC23": {
+  "end": "2023-12-29 00:00:00",
+  "expiry": "2023-12-29 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2023-06-12 00:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-29JAN27": {
+  "end": "2026-11-28 00:00:00",
+  "expiry": "2027-01-29 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 713,
+  "start": "2026-10-29 08:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-29MAR24": {
+  "end": "2024-03-29 00:00:00",
+  "expiry": "2024-03-29 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 4801,
+  "start": "2023-09-11 00:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-29MAY26": {
+  "end": "2026-05-29 00:00:00",
+  "expiry": "2026-05-29 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1505,
+  "start": "2026-03-27 08:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-29NOV24": {
+  "end": "2024-11-29 00:00:00",
+  "expiry": "2024-11-29 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1505,
+  "start": "2024-09-27 08:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-30AUG24": {
+  "end": "2024-08-30 00:00:00",
+  "expiry": "2024-08-30 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1505,
+  "start": "2024-06-28 08:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-30JAN26": {
+  "end": "2026-01-30 00:00:00",
+  "expiry": "2026-01-30 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1505,
+  "start": "2025-11-28 08:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-30MAY25": {
+  "end": "2025-05-30 00:00:00",
+  "expiry": "2025-05-30 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1505,
+  "start": "2025-03-28 08:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-30OCT26": {
+  "end": "2026-10-30 00:00:00",
+  "expiry": "2026-10-30 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 2201,
+  "start": "2026-07-30 08:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-31JAN25": {
+  "end": "2025-01-31 00:00:00",
+  "expiry": "2025-01-31 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1505,
+  "start": "2024-11-29 08:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-31JUL26": {
+  "end": "2026-07-31 00:00:00",
+  "expiry": "2026-07-31 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 2072,
+  "start": "2026-05-05 17:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-31MAY24": {
+  "end": "2024-05-31 00:00:00",
+  "expiry": "2024-05-31 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1505,
+  "start": "2024-03-29 08:00:00"
+ },
+ "kline_1h/deribit_fut/ETH-31OCT25": {
+  "end": "2025-10-31 00:00:00",
+  "expiry": "2025-10-31 08:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 1505,
+  "start": "2025-08-29 08:00:00"
+ },
+ "kline_1h/deribit_perp/BTC": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26233,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/deribit_perp/ETH": {
+  "end": "2026-11-28 00:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26233,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/okx_perp/ADA": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 1,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/okx_perp/APT": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/okx_perp/ARB": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 1,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/okx_perp/ATOM": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/okx_perp/AVAX": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/okx_perp/BCH": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/okx_perp/BNB": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/okx_perp/BTC": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/okx_perp/DOGE": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/okx_perp/DOT": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 1,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/okx_perp/ETH": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/okx_perp/FIL": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 1,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/okx_perp/LINK": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/okx_perp/LTC": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/okx_perp/NEAR": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/okx_perp/OP": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 1,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/okx_perp/SOL": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/okx_perp/SUI": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/okx_perp/TRX": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "kline_1h/okx_perp/XRP": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 0,
+   "ok": true
+  },
+  "rows": 26232,
+  "start": "2023-12-01 00:00:00"
+ },
+ "premium_1h/binance/ADA": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 2957,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "1 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 22061,
+   "ok": false
+  },
+  "rows": 26208,
+  "start": "2023-12-01 00:00:00"
+ },
+ "premium_1h/binance/APT": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 3667,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "1 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 21063,
+   "ok": false
+  },
+  "rows": 26208,
+  "start": "2023-12-01 00:00:00"
+ },
+ "premium_1h/binance/ARB": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 3020,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "1 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 21440,
+   "ok": false
+  },
+  "rows": 26208,
+  "start": "2023-12-01 00:00:00"
+ },
+ "premium_1h/binance/ATOM": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 2048,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "1 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 23257,
+   "ok": false
+  },
+  "rows": 26208,
+  "start": "2023-12-01 00:00:00"
+ },
+ "premium_1h/binance/AVAX": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 2928,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "1 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 21721,
+   "ok": false
+  },
+  "rows": 26208,
+  "start": "2023-12-01 00:00:00"
+ },
+ "premium_1h/binance/BCH": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 1943,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "1 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 23771,
+   "ok": false
+  },
+  "rows": 26208,
+  "start": "2023-12-01 00:00:00"
+ },
+ "premium_1h/binance/BNB": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 7945,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "1 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 10313,
+   "ok": false
+  },
+  "rows": 26208,
+  "start": "2023-12-01 00:00:00"
+ },
+ "premium_1h/binance/BTC": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 1669,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "1 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 22082,
+   "ok": false
+  },
+  "rows": 26208,
+  "start": "2023-12-01 00:00:00"
+ },
+ "premium_1h/binance/DOGE": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 2915,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "1 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 21655,
+   "ok": false
+  },
+  "rows": 26208,
+  "start": "2023-12-01 00:00:00"
+ },
+ "premium_1h/binance/DOT": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 2854,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "1 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 22199,
+   "ok": false
+  },
+  "rows": 26208,
+  "start": "2023-12-01 00:00:00"
+ },
+ "premium_1h/binance/ETH": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 1796,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "1 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 21990,
+   "ok": false
+  },
+  "rows": 26208,
+  "start": "2023-12-01 00:00:00"
+ },
+ "premium_1h/binance/FIL": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 3336,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "1 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 21559,
+   "ok": false
+  },
+  "rows": 26208,
+  "start": "2023-12-01 00:00:00"
+ },
+ "premium_1h/binance/LINK": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 3294,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "1 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 21216,
+   "ok": false
+  },
+  "rows": 26208,
+  "start": "2023-12-01 00:00:00"
+ },
+ "premium_1h/binance/LTC": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 2604,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "1 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 22094,
+   "ok": false
+  },
+  "rows": 26208,
+  "start": "2023-12-01 00:00:00"
+ },
+ "premium_1h/binance/NEAR": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 3009,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "1 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 22184,
+   "ok": false
+  },
+  "rows": 26208,
+  "start": "2023-12-01 00:00:00"
+ },
+ "premium_1h/binance/OP": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 3857,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "1 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 20312,
+   "ok": false
+  },
+  "rows": 26208,
+  "start": "2023-12-01 00:00:00"
+ },
+ "premium_1h/binance/SOL": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 2190,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "1 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 22038,
+   "ok": false
+  },
+  "rows": 26208,
+  "start": "2023-12-01 00:00:00"
+ },
+ "premium_1h/binance/SUI": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 2910,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "1 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 21679,
+   "ok": false
+  },
+  "rows": 26208,
+  "start": "2023-12-01 00:00:00"
+ },
+ "premium_1h/binance/TRX": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 2458,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "1 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 22743,
+   "ok": false
+  },
+  "rows": 26208,
+  "start": "2023-12-01 00:00:00"
+ },
+ "premium_1h/binance/XRP": {
+  "end": "2026-11-27 23:00:00",
+  "quality": {
+   "abs_ret_gt_25pct": 2651,
+   "dups": 0,
+   "gaps": 1,
+   "max_gap": "1 days 01:00:00",
+   "modal_step": "0 days 01:00:00",
+   "monotonic": true,
+   "nans": 0,
+   "nonpos_px": 21846,
+   "ok": false
+  },
+  "rows": 26208,
+  "start": "2023-12-01 00:00:00"
+ }
+}

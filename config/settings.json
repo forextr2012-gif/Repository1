@@ -1,0 +1,55 @@
+{
+  "mode": "RESEARCH",
+  "live_trading": {
+    "enabled": false,
+    "_note": "LIVE_TRADING is hard-disabled. Enabling requires ALL of: enabled=true here, env QAL_LIVE_AUTHORIZED=I_ACCEPT_REAL_LOSSES, and a signed authorization file config/LIVE_AUTHORIZATION. No order-submission code exists in this phase."
+  },
+  "data": {
+    "root": "data",
+    "history_start": "2023-12-01",
+    "history_end": "2026-11-28"
+  },
+  "fees": {
+    "_doc": "Base-tier (VIP0 / non-token-discount) public fee schedules, as fractions. Verify against official pages before any live use; tiers change.",
+    "binance":     {"spot_maker": 0.0010, "spot_taker": 0.0010, "perp_maker": 0.0002,  "perp_taker": 0.0005},
+    "okx":         {"spot_maker": 0.0008, "spot_taker": 0.0010, "perp_maker": 0.0002,  "perp_taker": 0.0005},
+    "bybit":       {"spot_maker": 0.0010, "spot_taker": 0.0010, "perp_maker": 0.0002,  "perp_taker": 0.00055},
+    "hyperliquid": {"spot_maker": 0.0004, "spot_taker": 0.0007, "perp_maker": 0.00015, "perp_taker": 0.00045},
+    "deribit":     {"spot_maker": 0.0000, "spot_taker": 0.0000, "perp_maker": 0.0000,  "perp_taker": 0.0005, "future_maker": 0.0000, "future_taker": 0.0005},
+    "bitget":      {"spot_maker": 0.0010, "spot_taker": 0.0010, "perp_maker": 0.0002,  "perp_taker": 0.0006},
+    "gate":        {"spot_maker": 0.0020, "spot_taker": 0.0020, "perp_maker": 0.0002,  "perp_taker": 0.0005},
+    "kucoin":      {"spot_maker": 0.0010, "spot_taker": 0.0010, "perp_maker": 0.0002,  "perp_taker": 0.0006},
+    "mexc":        {"spot_maker": 0.0000, "spot_taker": 0.0005, "perp_maker": 0.0000,  "perp_taker": 0.0002},
+    "kraken":      {"spot_maker": 0.0025, "spot_taker": 0.0040, "perp_maker": 0.0002,  "perp_taker": 0.0005},
+    "coinbase":    {"spot_maker": 0.0040, "spot_taker": 0.0060}
+  },
+  "costs": {
+    "_doc": "Slippage = half-spread + impact. Impact = k * sigma_daily * sqrt(order_notional / ADV) (square-root law). Latency cost = sigma_per_sec * sqrt(latency_s) adverse drift on the second leg.",
+    "impact_k": 0.7,
+    "default_latency_ms": 250,
+    "maker_fill_prob": 0.6,
+    "maker_adverse_selection_bps": 1.0,
+    "withdrawal_usd": {"USDT_TRC20": 1.0, "USDT_ERC20": 5.0, "BTC": 15.0},
+    "stress_multipliers": [1.0, 1.5, 2.0]
+  },
+  "risk": {
+    "max_gross_leverage": 2.0,
+    "perp_leverage": 2.0,
+    "min_liq_distance": 0.35,
+    "max_strategy_weight": 0.4,
+    "max_venue_exposure": 0.35,
+    "max_drawdown_halt": 0.10,
+    "daily_var_limit": 0.02,
+    "venue_haircut_annual": 0.01
+  },
+  "validation": {
+    "train_frac": 0.5,
+    "valid_frac": 0.25,
+    "holdout_frac": 0.25,
+    "bootstrap_block": 21,
+    "bootstrap_n": 5000,
+    "fdr_alpha": 0.05,
+    "min_trades": 20,
+    "risk_free_annual": 0.04
+  }
+}
