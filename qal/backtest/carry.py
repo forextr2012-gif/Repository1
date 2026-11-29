@@ -46,13 +46,17 @@ def _kernel(pa, pb, fra, frb, target, cost_side, notional, reb_thr, reb_fixed, m
             f = pos * q * pb[t + 1] * (frb[t + 1] - fra[t + 1])
             basis[t + 1] = b
             fund[t + 1] = f
-            expo[t + 1] = notional
+            expo[t + 1] = q * pb[t + 1]
             move = pb[t + 1] / ref - 1.0
             # short-perp margin: initial 1/lev of notional; loses `move` on rally
             if (1.0 / lev - pos * move) < mm:
                 liq += 1
+            # constant-notional accounting (audit fix G1): once notional drifts more than reb_thr
+            # from target, resize BOTH legs back to target notional and pay for the traded quantity.
             if abs(move) > reb_thr:
-                cost[t + 1] += 0.5 * abs(move) * notional * cost_side[t + 1] + reb_fixed
+                q_new = notional / pb[t + 1]
+                cost[t + 1] += abs(q_new - q) * pb[t + 1] * cost_side[t + 1] + reb_fixed
+                q = q_new
                 ref = pb[t + 1]
                 n_reb += 1
         pnl[t + 1] += basis[t + 1] + fund[t + 1]
@@ -61,7 +65,7 @@ def _kernel(pa, pb, fra, frb, target, cost_side, notional, reb_thr, reb_fixed, m
 
 
 def run(df: pd.DataFrame, target: np.ndarray, cost_side, lev: float = 2.0, kind: str = "spot_perp",
-        reb_thr: float = 0.25, reb_fixed: float = 1e-5, mm: float = 0.005) -> dict:
+        reb_thr: float = 0.10, reb_fixed: float = 1e-5, mm: float = 0.005) -> dict:
     """df: hourly frame with columns pa, pb (prices at t), fra, frb (funding paid at t, per settlement).
     target: desired position in {0, +1, -1} decided with info up to t (caller guarantees causality).
     +1 = long A / short B. cost_side: scalar or array, one-way cost fraction for BOTH legs."""

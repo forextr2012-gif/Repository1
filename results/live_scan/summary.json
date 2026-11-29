@@ -1,0 +1,44 @@
+{
+ "cross_exchange_spot_arb": {
+  "classification": "spot-only",
+  "size_usd": 10000,
+  "snapshots": 61,
+  "obs": 12780,
+  "window": [
+   "2026-11-28 20:04:13.269840+00:00",
+   "2026-11-28 20:24:18.852040+00:00"
+  ],
+  "n_positive": 0,
+  "max_net_bps": -13.092397202632785,
+  "median_best_route_net_bps": -13.760073249395477,
+  "max_gross_bps": 2.185115720087449,
+  "ann_return": null,
+  "finding": "0/12780 route-snapshots positive after taker fees; best -13.1 bps (gross max 2.2 bps vs 10-60 bps round-trip taker fees)"
+ },
+ "triangular_arb_okx_kucoin": {
+  "classification": "spot-only",
+  "size_usd": 10000,
+  "obs": 427,
+  "window": [
+   "2026-11-28 20:04:13.282078+00:00",
+   "2026-11-28 20:24:18.855204+00:00"
+  ],
+  "n_positive": 0,
+  "max_net_bps": -11.181940047143568,
+  "ann_return": null,
+  "finding": "0 of 854 cycles positive; best -11.2 bps; 3 taker fees = 24-30 bps drag"
+ },
+ "options_put_call_parity_deribit": {
+  "classification": "derivative",
+  "size_usd": 0,
+  "obs": 10479,
+  "window": [
+   "2026-11-28 20:04:21.166477+00:00",
+   "2026-11-28 20:23:07.975935+00:00"
+  ],
+  "n_positive": 0,
+  "max_edge_coin": -0.001808556315697149,
+  "ann_return": null,
+  "finding": "0 of 20958 conversion/reversal checks positive after fees; best -0.00181 coin units"
+ }
+}

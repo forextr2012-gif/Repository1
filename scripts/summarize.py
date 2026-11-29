@@ -91,14 +91,25 @@ def main():
         for name, r in ls.items():
             rows.append((name, "live_arbitrage", r["classification"], "REJECTED" if r["n_positive"] == 0 else "CANDIDATE",
                          [r["finding"]], {"size_usd": r["size_usd"]}, None, None, r, None))
+    for f in sorted((RES / "obi").glob("report_*.json")):
+        r = json.loads(f.read_text())
+        h = r["obi5_h10s"]
+        why = [r["verdict"], f"IC(10s)={h['ic']:.2f}: real but sub-bp signal; maker-quote skew untested (needs queue model)"]
+        rows.append((f"order_book_imbalance_{r['inst']}", "microstructure", "derivative (perp)",
+                     "REJECTED" if r["verdict"].startswith("REJECTED") else "CANDIDATE", why, {"horizon_s": 10},
+                     None, None, {"n": r["n"], "window": r["window"], "ann_return": None}, None))
     for name, fam, cls, st, why, bp, tr, va, ho, stv in rows:
         registry.set_strategy(name, fam, cls, st, " | ".join(why), bp, tr, va, ho, stv)
-    ranked = sorted(registry.strategies(), key=lambda s: -(json.loads(s["holdout"] or "{}") or {}).get("ann_return", -9)
-                    if s["holdout"] not in (None, "null") else 9)
+    def _oos(s):
+        ho = json.loads(s["holdout"]) if s["holdout"] not in (None, "null") else {}
+        v = (ho or {}).get("ann_return")
+        return v if isinstance(v, (int, float)) else float("-inf")
+    ranked = sorted(registry.strategies(), key=lambda s: (s["status"] != "VALIDATED", s["status"] != "DORMANT", -_oos(s)))
     print(f"{'strategy':45s} {'status':10s} {'OOS ann':>9s}  reason")
     for s in ranked:
         ho = json.loads(s["holdout"]) if s["holdout"] not in (None, "null") else {}
-        print(f"{s['name']:45s} {s['status']:10s} {ho.get('ann_return', float('nan')):9.2%}  {s['reason'][:110]}")
+        a = (ho or {}).get('ann_return')
+        print(f"{s['name']:45s} {s['status']:10s} {(f'{a:.2%}' if isinstance(a, (int, float)) else '—'):>9s}  {s['reason'][:100]}")
     print("total experiments logged:", registry.n_experiments())
 
 

@@ -1,0 +1,7 @@
+{
+ "holdout_all": -0.0012430018119482522,
+ "holdout_excluding_recon_period": -0.0010329314292691905,
+ "holdout_recon_funding_zeroed": -0.002240670570654024,
+ "recon_period_funding_total_equalweight": 0.0007530941552880464,
+ "panel_flag_rows_in_holdout": 649
+}

@@ -1,0 +1,304 @@
+{
+ "kernel_always_on": {
+  "train": {
+   "ann_geo": 0.1084330373174216,
+   "ann_simple": 0.10312498061895388,
+   "funding_ann": 0.1100308835487815
+  },
+  "valid": {
+   "ann_geo": 0.02353004067600284,
+   "ann_simple": 0.023346109152118374,
+   "funding_ann": 0.026964267175616653
+  },
+  "holdout": {
+   "ann_geo": -0.0012430018119482522,
+   "ann_simple": -0.0012475235942032272,
+   "funding_ann": 0.0025724939948024938
+  }
+ },
+ "corrected_always_on_20": {
+  "train": {
+   "ann_simple": 0.051454197058586955,
+   "funding_ann": 0.06373014242080961,
+   "cost_ann": 0.011847921351576172,
+   "ann_geo": 0.05272274392977949,
+   "sharpe_raw": 7.469093684840911,
+   "avg_capital_deployed": 1.0000000000000002,
+   "ann_with_idle_rf": 0.05145419705858695
+  },
+  "valid": {
+   "ann_simple": -0.004187998060458506,
+   "funding_ann": 0.0025835313939048293,
+   "cost_ann": 0.006554975313638793,
+   "ann_geo": -0.004180447196572179,
+   "sharpe_raw": -0.8289591022996676,
+   "avg_capital_deployed": 1.0000000000000002,
+   "ann_with_idle_rf": -0.004187998060458515
+  },
+  "holdout": {
+   "ann_simple": -0.004095405988120687,
+   "funding_ann": 0.003419302213115507,
+   "cost_ann": 0.007108586029530336,
+   "ann_geo": -0.004065917914548134,
+   "sharpe_raw": -1.3056916162403405,
+   "avg_capital_deployed": 1.0000000000000002,
+   "ann_with_idle_rf": -0.004095405988120695
+  }
+ },
+ "V1_btc_eth_always_on": {
+  "train": {
+   "ann_simple": 0.07266941507711817,
+   "funding_ann": 0.0757399384760319,
+   "cost_ann": 0.002706016057867065,
+   "ann_geo": 0.07528138680485852,
+   "sharpe_raw": 14.01359080446715,
+   "avg_capital_deployed": 1.0,
+   "ann_with_idle_rf": 0.07266941507711817
+  },
+  "valid": {
+   "ann_simple": 0.02736039521266668,
+   "funding_ann": 0.02956703715435299,
+   "cost_ann": 0.0020164314006463763,
+   "ann_geo": 0.02765824017791707,
+   "sharpe_raw": 14.261699237863253,
+   "avg_capital_deployed": 1.0,
+   "ann_with_idle_rf": 0.02736039521266668
+  },
+  "holdout": {
+   "ann_simple": 0.017431155106945817,
+   "funding_ann": 0.019586223492358692,
+   "cost_ann": 0.0020179684054378783,
+   "ann_geo": 0.017467996997857727,
+   "sharpe_raw": 7.5331296445409714,
+   "avg_capital_deployed": 1.0,
+   "ann_with_idle_rf": 0.017431155106945817
+  }
+ },
+ "V2_thr10_equal_1overN_idle": {
+  "train": {
+   "ann_simple": 0.030896898157497285,
+   "funding_ann": 0.04382052240068325,
+   "cost_ann": 0.01410716575264639,
+   "ann_geo": 0.03133344342097266,
+   "sharpe_raw": 5.670621240453301,
+   "avg_capital_deployed": 0.3374809393107656,
+   "ann_with_idle_rf": 0.057397660585066665
+  },
+  "valid": {
+   "ann_simple": -0.0004041878591795206,
+   "funding_ann": 4.379089231558462e-06,
+   "cost_ann": 0.000425636597565735,
+   "ann_geo": -0.00040303087271476024,
+   "sharpe_raw": -1.6322556870034335,
+   "avg_capital_deployed": 0.00024397682220189082,
+   "ann_with_idle_rf": 0.039586053067932406
+  },
+  "holdout": {
+   "ann_simple": -7.985294454244867e-05,
+   "funding_ann": 6.230870407026772e-05,
+   "cost_ann": 0.00012565034562884162,
+   "ann_geo": -7.934717026947258e-05,
+   "sharpe_raw": -0.7537725614819962,
+   "avg_capital_deployed": 0.000800548947849954,
+   "ann_with_idle_rf": 0.03988812509754355
+  }
+ },
+ "V3_thr10_concentrated": {
+  "train": {
+   "ann_simple": -0.004762189171084091,
+   "funding_ann": 0.05336402188266,
+   "cost_ann": 0.059392569289765995,
+   "ann_geo": -0.004825405997736842,
+   "sharpe_raw": -0.3779959197970581,
+   "avg_capital_deployed": 0.45867642573955475,
+   "ann_with_idle_rf": 0.016890753799333715
+  },
+  "valid": {
+   "ann_simple": -0.008083757183590412,
+   "funding_ann": 8.758178463116924e-05,
+   "cost_ann": 0.0085127319513147,
+   "ann_geo": -0.008041389814451905,
+   "sharpe_raw": -1.6322556870034335,
+   "avg_capital_deployed": 0.004879536444037816,
+   "ann_with_idle_rf": 0.03172106135864808
+  },
+  "holdout": {
+   "ann_simple": -0.0015970588908489733,
+   "funding_ann": 0.0012461740814053545,
+   "cost_ann": 0.002513006912576832,
+   "ann_geo": -0.001587847658060637,
+   "sharpe_raw": -0.7537725614819963,
+   "avg_capital_deployed": 0.016010978956999086,
+   "ann_with_idle_rf": 0.03776250195087106
+  }
+ },
+ "V4_btc_eth_thr10_concentrated": {
+  "train": {
+   "ann_simple": 0.03835769282807905,
+   "funding_ann": 0.04842927710039264,
+   "cost_ann": 0.010934405395990622,
+   "ann_geo": 0.03904530934139916,
+   "sharpe_raw": 6.328041968038395,
+   "avg_capital_deployed": 0.4104910033546813,
+   "ann_with_idle_rf": 0.0619380526938918
+  },
+  "valid": {
+   "ann_simple": 0.0,
+   "funding_ann": 0.0,
+   "cost_ann": 0.0,
+   "ann_geo": 0.0,
+   "sharpe_raw": NaN,
+   "avg_capital_deployed": 0.0,
+   "ann_with_idle_rf": 0.04
+  },
+  "holdout": {
+   "ann_simple": 0.0,
+   "funding_ann": 0.0,
+   "cost_ann": 0.0,
+   "ann_geo": 0.0,
+   "sharpe_raw": NaN,
+   "avg_capital_deployed": 0.0,
+   "ann_with_idle_rf": 0.04
+  }
+ },
+ "V5_top3_weekly": {
+  "train": {
+   "ann_simple": -0.001072442966053307,
+   "funding_ann": 0.08006872199704966,
+   "cost_ann": 0.08159485990025328,
+   "ann_geo": -0.0011793294177858682,
+   "sharpe_raw": -0.07268782460410182,
+   "avg_capital_deployed": 0.9433516315949985,
+   "ann_with_idle_rf": 0.0011934917701467546
+  },
+  "valid": {
+   "ann_simple": -0.04789624773391243,
+   "funding_ann": 0.02891196690611986,
+   "cost_ann": 0.07804846867236825,
+   "ann_geo": -0.04674651565105192,
+   "sharpe_raw": -3.2753720053822684,
+   "avg_capital_deployed": 1.0,
+   "ann_with_idle_rf": -0.04789624773391243
+  },
+  "holdout": {
+   "ann_simple": -0.028124849182046392,
+   "funding_ann": 0.026911824710402033,
+   "cost_ann": 0.05423593201276556,
+   "ann_geo": -0.027608027086924336,
+   "sharpe_raw": -2.809209672463619,
+   "avg_capital_deployed": 1.0,
+   "ann_with_idle_rf": -0.028124849182046392
+  }
+ },
+ "V6_thr5_concentrated": {
+  "train": {
+   "ann_simple": -0.05197856373685899,
+   "funding_ann": 0.06892833177316178,
+   "cost_ann": 0.12184261968255423,
+   "ann_geo": -0.050792034760422045,
+   "sharpe_raw": -2.6473202028928604,
+   "avg_capital_deployed": 0.8671088746569076,
+   "ann_with_idle_rf": -0.04666291872313529
+  },
+  "valid": {
+   "ann_simple": -0.154076452613982,
+   "funding_ann": 0.026113861099278577,
+   "cost_ann": 0.18026589261139403,
+   "ann_geo": -0.14262394712833515,
+   "sharpe_raw": -7.845835046098142,
+   "avg_capital_deployed": 0.852394022567856,
+   "ann_with_idle_rf": -0.14817221351669624
+  },
+  "holdout": {
+   "ann_simple": -0.13204091132221626,
+   "funding_ann": 0.02235139009455148,
+   "cost_ann": 0.15561537910950113,
+   "ann_geo": -0.12311514348862662,
+   "sharpe_raw": -7.440911798016997,
+   "avg_capital_deployed": 0.801158889905459,
+   "ann_with_idle_rf": -0.12408726691843462
+  }
+ },
+ "ZEROCOST_always_on_20": {
+  "train": {
+   "ann_simple": 0.06330211841016312,
+   "funding_ann": 0.06373014242080961,
+   "cost_ann": 0.0,
+   "ann_geo": 0.06526256512648199,
+   "sharpe_raw": 10.685927846759244,
+   "avg_capital_deployed": 1.0000000000000002,
+   "ann_with_idle_rf": 0.0633021184101631
+  },
+  "valid": {
+   "ann_simple": 0.002366977253180288,
+   "funding_ann": 0.0025835313939048293,
+   "cost_ann": 0.0,
+   "ann_geo": 0.0023499254186891694,
+   "sharpe_raw": 0.456504512378052,
+   "avg_capital_deployed": 1.0000000000000002,
+   "ann_with_idle_rf": 0.0023669772531802794
+  },
+  "holdout": {
+   "ann_simple": 0.0030131800414096473,
+   "funding_ann": 0.003419302213115507,
+   "cost_ann": 0.0,
+   "ann_geo": 0.0029941208375796613,
+   "sharpe_raw": 1.0137272041471086,
+   "avg_capital_deployed": 1.0000000000000002,
+   "ann_with_idle_rf": 0.0030131800414096386
+  }
+ },
+ "ZEROCOST_V3_thr10_concentrated": {
+  "train": {
+   "ann_simple": 0.054630380118681904,
+   "funding_ann": 0.05336402188266,
+   "cost_ann": 0.0,
+   "ann_geo": 0.056075194869496414,
+   "sharpe_raw": 9.355231820721578,
+   "avg_capital_deployed": 0.45867642573955475,
+   "ann_with_idle_rf": 0.07628332308909971
+  },
+  "valid": {
+   "ann_simple": 0.00042897476772428756,
+   "funding_ann": 8.758178463116924e-05,
+   "cost_ann": 0.0,
+   "ann_geo": 0.0004278344890564778,
+   "sharpe_raw": 1.2610415792967415,
+   "avg_capital_deployed": 0.004879536444037816,
+   "ann_with_idle_rf": 0.040233793309962775
+  },
+  "holdout": {
+   "ann_simple": 0.0009159480217278585,
+   "funding_ann": 0.0012461740814053545,
+   "cost_ann": 0.0,
+   "ann_geo": 0.0009103458554726718,
+   "sharpe_raw": 1.4878666295509075,
+   "avg_capital_deployed": 0.016010978956999086,
+   "ann_with_idle_rf": 0.04027550886344789
+  }
+ },
+ "n_variants_tried_D": 6,
+ "recon_period_funding_per_asset_unit_capital": {
+  "BTC": 0.0026985206265325835,
+  "ETH": 0.000761307903085825,
+  "SOL": 0.0005598096790289734,
+  "XRP": 0.0014852865225981927,
+  "DOGE": 0.0004842078179488854,
+  "BNB": 0.005639232698034638,
+  "ADA": -0.0016763250565102463,
+  "AVAX": -0.0017914298916178123,
+  "LINK": 0.0008706964973270488,
+  "LTC": 0.00026403141187374113,
+  "TRX": -0.0038708720794652773,
+  "DOT": -0.003233170691459142,
+  "BCH": -0.003846971303935299,
+  "SUI": -8.421658579117254e-05,
+  "NEAR": 0.0022416019362096738,
+  "APT": -0.003752824293297613,
+  "ARB": -0.002136593357957007,
+  "OP": -0.0036886569485896532,
+  "FIL": 0.00024295155798481367,
+  "ATOM": -0.002621577832701431
+ },
+ "recon_period_funding_equalweight": -0.000572749569535014
+}

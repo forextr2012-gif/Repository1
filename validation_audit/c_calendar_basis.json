@@ -1,0 +1,318 @@
+{
+ "BTC_thr0.04_stalefilterFalse": {
+  "train": {
+   "ann": 0.06993875293368257,
+   "tim": null
+  },
+  "valid": {
+   "ann": 0.02461739574670818,
+   "tim": null
+  },
+  "holdout": {
+   "ann": 0.013288971063406985,
+   "tim": null
+  },
+  "n_trades": 14,
+  "n_stale_entries": 0,
+  "stale_entries": []
+ },
+ "BTC_thr0.04_stalefilterTrue": {
+  "train": {
+   "ann": 0.06993875293368257,
+   "tim": null
+  },
+  "valid": {
+   "ann": 0.02461739574670818,
+   "tim": null
+  },
+  "holdout": {
+   "ann": 0.013288971063406985,
+   "tim": null
+  },
+  "n_trades": 14,
+  "n_stale_entries": 0,
+  "stale_entries": []
+ },
+ "BTC_thr0.06_stalefilterFalse": {
+  "train": {
+   "ann": 0.07186405665730144,
+   "tim": null
+  },
+  "valid": {
+   "ann": 0.03187451984788514,
+   "tim": null
+  },
+  "holdout": {
+   "ann": 0.012163731928211075,
+   "tim": null
+  },
+  "n_trades": 13,
+  "n_stale_entries": 0,
+  "stale_entries": []
+ },
+ "BTC_thr0.06_stalefilterTrue": {
+  "train": {
+   "ann": 0.07186405665730144,
+   "tim": null
+  },
+  "valid": {
+   "ann": 0.03187451984788514,
+   "tim": null
+  },
+  "holdout": {
+   "ann": 0.012163731928211075,
+   "tim": null
+  },
+  "n_trades": 13,
+  "n_stale_entries": 0,
+  "stale_entries": []
+ },
+ "BTC_thr0.08_stalefilterFalse": {
+  "train": {
+   "ann": 0.06890401386597622,
+   "tim": null
+  },
+  "valid": {
+   "ann": 0.01734878472557755,
+   "tim": null
+  },
+  "holdout": {
+   "ann": 0.0,
+   "tim": null
+  },
+  "n_trades": 12,
+  "n_stale_entries": 0,
+  "stale_entries": []
+ },
+ "BTC_thr0.08_stalefilterTrue": {
+  "train": {
+   "ann": 0.06890401386597622,
+   "tim": null
+  },
+  "valid": {
+   "ann": 0.01734878472557755,
+   "tim": null
+  },
+  "holdout": {
+   "ann": 0.0,
+   "tim": null
+  },
+  "n_trades": 12,
+  "n_stale_entries": 0,
+  "stale_entries": []
+ },
+ "BTC_thr0.12_stalefilterFalse": {
+  "train": {
+   "ann": 0.06842159721062036,
+   "tim": null
+  },
+  "valid": {
+   "ann": 0.0,
+   "tim": null
+  },
+  "holdout": {
+   "ann": 0.0,
+   "tim": null
+  },
+  "n_trades": 9,
+  "n_stale_entries": 0,
+  "stale_entries": []
+ },
+ "BTC_thr0.12_stalefilterTrue": {
+  "train": {
+   "ann": 0.06842159721062036,
+   "tim": null
+  },
+  "valid": {
+   "ann": 0.0,
+   "tim": null
+  },
+  "holdout": {
+   "ann": 0.0,
+   "tim": null
+  },
+  "n_trades": 9,
+  "n_stale_entries": 0,
+  "stale_entries": []
+ },
+ "ETH_thr0.04_stalefilterFalse": {
+  "train": {
+   "ann": 0.07484398206553355,
+   "tim": null
+  },
+  "valid": {
+   "ann": 0.03239971119341889,
+   "tim": null
+  },
+  "holdout": {
+   "ann": 0.022680900219888445,
+   "tim": null
+  },
+  "n_trades": 16,
+  "n_stale_entries": 3,
+  "stale_entries": [
+   [
+    "ETH-25APR25",
+    "2025-03-01 08:00:00",
+    0.204
+   ],
+   [
+    "ETH-31JUL26",
+    "2026-05-11 08:00:00",
+    0.042
+   ],
+   [
+    "ETH-30OCT26",
+    "2026-08-03 08:00:00",
+    0.056
+   ]
+  ]
+ },
+ "ETH_thr0.04_stalefilterTrue": {
+  "train": {
+   "ann": 0.0587386905263898,
+   "tim": null
+  },
+  "valid": {
+   "ann": 0.027808703124954315,
+   "tim": null
+  },
+  "holdout": {
+   "ann": 0.012999963237023682,
+   "tim": null
+  },
+  "n_trades": 15,
+  "n_stale_entries": 0,
+  "stale_entries": []
+ },
+ "ETH_thr0.06_stalefilterFalse": {
+  "train": {
+   "ann": 0.07484398206553355,
+   "tim": null
+  },
+  "valid": {
+   "ann": 0.02473269605391426,
+   "tim": null
+  },
+  "holdout": {
+   "ann": 0.005780426842059372,
+   "tim": null
+  },
+  "n_trades": 13,
+  "n_stale_entries": 1,
+  "stale_entries": [
+   [
+    "ETH-25APR25",
+    "2025-03-01 08:00:00",
+    0.204
+   ]
+  ]
+ },
+ "ETH_thr0.06_stalefilterTrue": {
+  "train": {
+   "ann": 0.060126000126401236,
+   "tim": null
+  },
+  "valid": {
+   "ann": 0.02473269605391426,
+   "tim": null
+  },
+  "holdout": {
+   "ann": 0.005780426842059372,
+   "tim": null
+  },
+  "n_trades": 13,
+  "n_stale_entries": 0,
+  "stale_entries": []
+ },
+ "ETH_thr0.08_stalefilterFalse": {
+  "train": {
+   "ann": 0.0841258769869162,
+   "tim": null
+  },
+  "valid": {
+   "ann": 0.005795940959979262,
+   "tim": null
+  },
+  "holdout": {
+   "ann": 0.0,
+   "tim": null
+  },
+  "n_trades": 12,
+  "n_stale_entries": 2,
+  "stale_entries": [
+   [
+    "ETH-29NOV24",
+    "2024-10-03 08:00:00",
+    0.144
+   ],
+   [
+    "ETH-25APR25",
+    "2025-03-01 08:00:00",
+    0.204
+   ]
+  ]
+ },
+ "ETH_thr0.08_stalefilterTrue": {
+  "train": {
+   "ann": 0.06229755589200936,
+   "tim": null
+  },
+  "valid": {
+   "ann": 0.005795940959979262,
+   "tim": null
+  },
+  "holdout": {
+   "ann": 0.0,
+   "tim": null
+  },
+  "n_trades": 12,
+  "n_stale_entries": 0,
+  "stale_entries": []
+ },
+ "ETH_thr0.12_stalefilterFalse": {
+  "train": {
+   "ann": 0.07402611695514905,
+   "tim": null
+  },
+  "valid": {
+   "ann": 0.0,
+   "tim": null
+  },
+  "holdout": {
+   "ann": 0.0,
+   "tim": null
+  },
+  "n_trades": 9,
+  "n_stale_entries": 2,
+  "stale_entries": [
+   [
+    "ETH-29NOV24",
+    "2024-10-03 08:00:00",
+    0.144
+   ],
+   [
+    "ETH-25APR25",
+    "2025-03-01 08:00:00",
+    0.204
+   ]
+  ]
+ },
+ "ETH_thr0.12_stalefilterTrue": {
+  "train": {
+   "ann": 0.04979512674992104,
+   "tim": null
+  },
+  "valid": {
+   "ann": 0.0,
+   "tim": null
+  },
+  "holdout": {
+   "ann": 0.0,
+   "tim": null
+  },
+  "n_trades": 8,
+  "n_stale_entries": 0,
+  "stale_entries": []
+ }
+}

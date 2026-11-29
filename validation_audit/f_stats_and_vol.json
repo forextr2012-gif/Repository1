@@ -1,0 +1,41 @@
+{
+ "psr_module_vs_indep": [
+  0.9828574586266844,
+  0.9828574586266844
+ ],
+ "dsr_module_vs_indep": [
+  0.3938973652452534,
+  0.3938973652452534
+ ],
+ "carry_train_dsr_module": 0.9999999999999996,
+ "carry_train_dsr_empirical_trial_std": 0.999225868484028,
+ "carry_train_trial_sr_std_daily": 0.13396042656916912,
+ "null_se": 0.04275691248090128,
+ "bootstrap_null_rejection_rate_at_5pct": 0.09666666666666666,
+ "holm": {
+  "a": true,
+  "b": true,
+  "c": false,
+  "d": false
+ },
+ "bh": {
+  "a": true,
+  "b": true,
+  "c": true,
+  "d": false
+ },
+ "sharpe_rf_of_3.9pct_riskless": -3.520280207506767,
+ "dvol_open_equals_prev_close_frac": 0.9268069533394327,
+ "corr(dDVOL_close_D, |ret over day D|)": 0.2643187143483183,
+ "corr(dDVOL_close_D, |ret over day D-1|)": -0.1256994844136791,
+ "vol_premium_strike_lag": {
+  "BTC_lag0_mean_pnl_vega_monthly": 0.6415460489396521,
+  "BTC_lag0_mean_pnl_vega_alldays": 1.2748512079968046,
+  "BTC_lag1_mean_pnl_vega_monthly": 0.3732697088081676,
+  "BTC_lag1_mean_pnl_vega_alldays": 1.2256375586869908,
+  "ETH_lag0_mean_pnl_vega_monthly": -4.092902707412197,
+  "ETH_lag0_mean_pnl_vega_alldays": -3.4493642726354903,
+  "ETH_lag1_mean_pnl_vega_monthly": -4.338760398560919,
+  "ETH_lag1_mean_pnl_vega_alldays": -3.513325977215814
+ }
+}

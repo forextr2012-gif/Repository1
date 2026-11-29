@@ -79,6 +79,9 @@ def main():
         grid_idx = pd.date_range("2024-01-01", spot.index.max().floor("h"), freq="h")
         S = spot.reindex(grid_idx).ffill()
         fut_px = {nm: panel.price_at(df).reindex(grid_idx) for nm, (exp, df) in futs.items()}
+        # audit fix G2: only enter on a bar that actually traded (stale zero-volume closes excluded)
+        fut_vol = {nm: df.set_index(df.ts + pd.Timedelta(hours=1)).volume.reindex(grid_idx).fillna(0.0).to_numpy()
+                   for nm, (exp, df) in futs.items()}
         exps = {nm: exp for nm, (exp, _) in futs.items()}
         print(c, "contracts:", len(futs), "first", min(exps.values()).date() if exps else None)
         # observed annualised basis panel (for research record)
@@ -105,7 +108,8 @@ def main():
                     for nm, F in fut_px.items():
                         dte = (exps[nm] - t).total_seconds() / 86400
                         f = F.iloc[i]
-                        if dte_rng[0] <= dte <= dte_rng[1] and not np.isnan(f) and not np.isnan(S.iloc[i]):
+                        if (dte_rng[0] <= dte <= dte_rng[1] and not np.isnan(f) and not np.isnan(S.iloc[i])
+                                and fut_vol[nm][i] > 0 and f > 0):
                             ab = (f / S.iloc[i] - 1) * 365 / dte
                             if ab > thr and (best is None or ab > best[1]):
                                 best = (nm, ab, dte)

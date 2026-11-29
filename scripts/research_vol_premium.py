@@ -52,6 +52,7 @@ def main():
     registry.clear_family("vol_premium")
     for cur in ["BTC", "ETH"]:
         dv = dvol(cur).set_index("ts")["close"]
+        dv.index = dv.index + pd.Timedelta(days=1)  # audit fix G3: day-D close is only known at end of day D
         sp = panel.price_at(store.load("kline_1h", "binance_spot", cur))
         daily_px = sp[sp.index.hour == 0]
         lr = np.log(daily_px).diff()

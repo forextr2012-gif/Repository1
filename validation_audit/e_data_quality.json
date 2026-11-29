@@ -1,0 +1,688 @@
+{
+ "manifest_entries": 303,
+ "manifest_not_ok": [
+  "kline_1h/deribit_fut/ETH-25OCT24",
+  "kline_1h/deribit_fut/ETH-27FEB26",
+  "premium_1h/binance/ADA",
+  "premium_1h/binance/APT",
+  "premium_1h/binance/ARB",
+  "premium_1h/binance/ATOM",
+  "premium_1h/binance/AVAX",
+  "premium_1h/binance/BCH",
+  "premium_1h/binance/BNB",
+  "premium_1h/binance/BTC",
+  "premium_1h/binance/DOGE",
+  "premium_1h/binance/DOT",
+  "premium_1h/binance/ETH",
+  "premium_1h/binance/FIL",
+  "premium_1h/binance/LINK",
+  "premium_1h/binance/LTC",
+  "premium_1h/binance/NEAR",
+  "premium_1h/binance/OP",
+  "premium_1h/binance/SOL",
+  "premium_1h/binance/SUI",
+  "premium_1h/binance/TRX",
+  "premium_1h/binance/XRP"
+ ],
+ "manifest_with_gaps": {
+  "funding/hyperliquid/ADA": [
+   1,
+   "0 days 02:00:00"
+  ],
+  "funding/hyperliquid/APT": [
+   1,
+   "0 days 02:00:00"
+  ],
+  "funding/hyperliquid/ARB": [
+   1,
+   "0 days 02:00:00"
+  ],
+  "funding/hyperliquid/ATOM": [
+   1,
+   "0 days 02:00:00"
+  ],
+  "funding/hyperliquid/AVAX": [
+   1,
+   "0 days 02:00:00"
+  ],
+  "funding/hyperliquid/BCH": [
+   1,
+   "0 days 02:00:00"
+  ],
+  "funding/hyperliquid/BNB": [
+   1,
+   "0 days 02:00:00"
+  ],
+  "funding/hyperliquid/BTC": [
+   1,
+   "0 days 02:00:00"
+  ],
+  "funding/hyperliquid/DOGE": [
+   1,
+   "0 days 02:00:00"
+  ],
+  "funding/hyperliquid/DOT": [
+   1,
+   "0 days 02:00:00"
+  ],
+  "funding/hyperliquid/ETH": [
+   1,
+   "0 days 02:00:00"
+  ],
+  "funding/hyperliquid/FIL": [
+   1,
+   "0 days 02:00:00"
+  ],
+  "funding/hyperliquid/LINK": [
+   1,
+   "0 days 02:00:00"
+  ],
+  "funding/hyperliquid/LTC": [
+   1,
+   "0 days 02:00:00"
+  ],
+  "funding/hyperliquid/NEAR": [
+   1,
+   "0 days 02:00:00"
+  ],
+  "funding/hyperliquid/OP": [
+   1,
+   "0 days 02:00:00"
+  ],
+  "funding/hyperliquid/SOL": [
+   1,
+   "0 days 02:00:00"
+  ],
+  "funding/hyperliquid/SUI": [
+   1,
+   "0 days 02:00:00"
+  ],
+  "funding/hyperliquid/TRX": [
+   1,
+   "0 days 02:00:00"
+  ],
+  "funding/hyperliquid/XRP": [
+   1,
+   "0 days 02:00:00"
+  ],
+  "funding/kucoin/TRX": [
+   1,
+   "13 days 12:00:00"
+  ],
+  "premium_1h/binance/ADA": [
+   1,
+   "1 days 01:00:00"
+  ],
+  "premium_1h/binance/APT": [
+   1,
+   "1 days 01:00:00"
+  ],
+  "premium_1h/binance/ARB": [
+   1,
+   "1 days 01:00:00"
+  ],
+  "premium_1h/binance/ATOM": [
+   1,
+   "1 days 01:00:00"
+  ],
+  "premium_1h/binance/AVAX": [
+   1,
+   "1 days 01:00:00"
+  ],
+  "premium_1h/binance/BCH": [
+   1,
+   "1 days 01:00:00"
+  ],
+  "premium_1h/binance/BNB": [
+   1,
+   "1 days 01:00:00"
+  ],
+  "premium_1h/binance/BTC": [
+   1,
+   "1 days 01:00:00"
+  ],
+  "premium_1h/binance/DOGE": [
+   1,
+   "1 days 01:00:00"
+  ],
+  "premium_1h/binance/DOT": [
+   1,
+   "1 days 01:00:00"
+  ],
+  "premium_1h/binance/ETH": [
+   1,
+   "1 days 01:00:00"
+  ],
+  "premium_1h/binance/FIL": [
+   1,
+   "1 days 01:00:00"
+  ],
+  "premium_1h/binance/LINK": [
+   1,
+   "1 days 01:00:00"
+  ],
+  "premium_1h/binance/LTC": [
+   1,
+   "1 days 01:00:00"
+  ],
+  "premium_1h/binance/NEAR": [
+   1,
+   "1 days 01:00:00"
+  ],
+  "premium_1h/binance/OP": [
+   1,
+   "1 days 01:00:00"
+  ],
+  "premium_1h/binance/SOL": [
+   1,
+   "1 days 01:00:00"
+  ],
+  "premium_1h/binance/SUI": [
+   1,
+   "1 days 01:00:00"
+  ],
+  "premium_1h/binance/TRX": [
+   1,
+   "1 days 01:00:00"
+  ],
+  "premium_1h/binance/XRP": [
+   1,
+   "1 days 01:00:00"
+  ]
+ },
+ "manifest_abs_ret_gt_25pct": {
+  "dvol_1d/deribit/BTC": 2,
+  "kline_1h/binance_perp/ADA": 1,
+  "kline_1h/binance_perp/ARB": 1,
+  "kline_1h/binance_perp/FIL": 1,
+  "kline_1h/binance_perp/OP": 1,
+  "kline_1h/binance_spot/ADA": 1,
+  "kline_1h/binance_spot/ARB": 1,
+  "kline_1h/binance_spot/FIL": 1,
+  "kline_1h/binance_spot/OP": 1,
+  "kline_1h/deribit_fut/ETH-25OCT24": 1,
+  "kline_1h/deribit_fut/ETH-27FEB26": 1,
+  "kline_1h/okx_perp/ADA": 1,
+  "kline_1h/okx_perp/ARB": 1,
+  "kline_1h/okx_perp/DOT": 1,
+  "kline_1h/okx_perp/FIL": 1,
+  "kline_1h/okx_perp/OP": 1,
+  "premium_1h/binance/ADA": 2957,
+  "premium_1h/binance/APT": 3667,
+  "premium_1h/binance/ARB": 3020,
+  "premium_1h/binance/ATOM": 2048,
+  "premium_1h/binance/AVAX": 2928,
+  "premium_1h/binance/BCH": 1943,
+  "premium_1h/binance/BNB": 7945,
+  "premium_1h/binance/BTC": 1669,
+  "premium_1h/binance/DOGE": 2915,
+  "premium_1h/binance/DOT": 2854,
+  "premium_1h/binance/ETH": 1796,
+  "premium_1h/binance/FIL": 3336,
+  "premium_1h/binance/LINK": 3294,
+  "premium_1h/binance/LTC": 2604,
+  "premium_1h/binance/NEAR": 3009,
+  "premium_1h/binance/OP": 3857,
+  "premium_1h/binance/SOL": 2190,
+  "premium_1h/binance/SUI": 2910,
+  "premium_1h/binance/TRX": 2458,
+  "premium_1h/binance/XRP": 2651
+ },
+ "scan_summary": {
+  "total_dups": 0,
+  "total_missing_steps": 480,
+  "non_monotonic": 0
+ },
+ "scan_missing_steps_nonzero": [
+  {
+   "ds": "premium_1h/binance",
+   "sym": "BTC",
+   "missing_steps": 24
+  },
+  {
+   "ds": "premium_1h/binance",
+   "sym": "ETH",
+   "missing_steps": 24
+  },
+  {
+   "ds": "premium_1h/binance",
+   "sym": "SOL",
+   "missing_steps": 24
+  },
+  {
+   "ds": "premium_1h/binance",
+   "sym": "XRP",
+   "missing_steps": 24
+  },
+  {
+   "ds": "premium_1h/binance",
+   "sym": "DOGE",
+   "missing_steps": 24
+  },
+  {
+   "ds": "premium_1h/binance",
+   "sym": "BNB",
+   "missing_steps": 24
+  },
+  {
+   "ds": "premium_1h/binance",
+   "sym": "ADA",
+   "missing_steps": 24
+  },
+  {
+   "ds": "premium_1h/binance",
+   "sym": "AVAX",
+   "missing_steps": 24
+  },
+  {
+   "ds": "premium_1h/binance",
+   "sym": "LINK",
+   "missing_steps": 24
+  },
+  {
+   "ds": "premium_1h/binance",
+   "sym": "LTC",
+   "missing_steps": 24
+  },
+  {
+   "ds": "premium_1h/binance",
+   "sym": "TRX",
+   "missing_steps": 24
+  },
+  {
+   "ds": "premium_1h/binance",
+   "sym": "DOT",
+   "missing_steps": 24
+  },
+  {
+   "ds": "premium_1h/binance",
+   "sym": "BCH",
+   "missing_steps": 24
+  },
+  {
+   "ds": "premium_1h/binance",
+   "sym": "SUI",
+   "missing_steps": 24
+  },
+  {
+   "ds": "premium_1h/binance",
+   "sym": "NEAR",
+   "missing_steps": 24
+  },
+  {
+   "ds": "premium_1h/binance",
+   "sym": "APT",
+   "missing_steps": 24
+  },
+  {
+   "ds": "premium_1h/binance",
+   "sym": "ARB",
+   "missing_steps": 24
+  },
+  {
+   "ds": "premium_1h/binance",
+   "sym": "OP",
+   "missing_steps": 24
+  },
+  {
+   "ds": "premium_1h/binance",
+   "sym": "FIL",
+   "missing_steps": 24
+  },
+  {
+   "ds": "premium_1h/binance",
+   "sym": "ATOM",
+   "missing_steps": 24
+  }
+ ],
+ "spot_perp_basis": {
+  "BTC": {
+   "max_abs_basis": 0.0028880516283797952,
+   "p99": 0.0010317083854703018
+  },
+  "ETH": {
+   "max_abs_basis": 0.005232544279959006,
+   "p99": 0.001047294712201094
+  },
+  "SOL": {
+   "max_abs_basis": 0.014011685021456999,
+   "p99": 0.0013179691127011217
+  },
+  "XRP": {
+   "max_abs_basis": 0.002869315711677256,
+   "p99": 0.0012999823538113854
+  },
+  "DOGE": {
+   "max_abs_basis": 0.005512054399340549,
+   "p99": 0.0012708963597971858
+  },
+  "BNB": {
+   "max_abs_basis": 0.013516941474904787,
+   "p99": 0.0016648224095147989
+  },
+  "ADA": {
+   "max_abs_basis": 0.0029055690072639084,
+   "p99": 0.0015865369348835204
+  },
+  "AVAX": {
+   "max_abs_basis": 0.0040832049306626095,
+   "p99": 0.0015900956627098743
+  },
+  "LINK": {
+   "max_abs_basis": 0.005610859728506945,
+   "p99": 0.0015602227409389356
+  },
+  "LTC": {
+   "max_abs_basis": 0.0026938618433711703,
+   "p99": 0.0013328126934306754
+  },
+  "TRX": {
+   "max_abs_basis": 0.010262424864389441,
+   "p99": 0.0017876001914446432
+  },
+  "DOT": {
+   "max_abs_basis": 0.007991660875608098,
+   "p99": 0.0022456290623267838
+  },
+  "BCH": {
+   "max_abs_basis": 0.005864069622876222,
+   "p99": 0.0015338377385287864
+  },
+  "SUI": {
+   "max_abs_basis": 0.02498978221521575,
+   "p99": 0.0014879368757459103
+  },
+  "NEAR": {
+   "max_abs_basis": 0.006126295947219584,
+   "p99": 0.0019207849337569308
+  },
+  "APT": {
+   "max_abs_basis": 0.021746186303148396,
+   "p99": 0.0023219018426957703
+  },
+  "ARB": {
+   "max_abs_basis": 0.006575130535679707,
+   "p99": 0.00198155216909206
+  },
+  "OP": {
+   "max_abs_basis": 0.011075949367088667,
+   "p99": 0.0021892858854158704
+  },
+  "FIL": {
+   "max_abs_basis": 0.024118738404452666,
+   "p99": 0.002453676717716201
+  },
+  "ATOM": {
+   "max_abs_basis": 0.009641873278236957,
+   "p99": 0.0022136137244050946
+  }
+ },
+ "TRX": {
+  "holdout_sum": -0.07814050305555556,
+  "holdout_apr": -0.10447356635632886,
+  "holdout_neg_frac": 0.5975609756097561,
+  "full_neg_frac": 0.41310975609756095,
+  "monthly_apr": {
+   "2025-12-31": 0.0017,
+   "2026-01-31": -0.0518,
+   "2026-02-28": -0.1298,
+   "2026-03-31": -0.0313,
+   "2026-04-30": -0.0579,
+   "2026-05-31": 0.0293,
+   "2026-06-30": -0.3083,
+   "2026-07-31": -0.0944,
+   "2026-08-31": 0.007,
+   "2026-09-30": -0.2128,
+   "2026-10-31": -0.1857,
+   "2026-11-30": -0.0774
+  }
+ },
+ "recon_accuracy_12m": [
+  {
+   "sym": "BTC",
+   "n": 1092,
+   "corr": 0.7694,
+   "mae_bp": 0.2797,
+   "bias_bp": -0.0194,
+   "sum_true": 0.0345,
+   "sum_rec": 0.0324,
+   "sign_agree": 0.8333,
+   "stored_vs_fn_maxdiff": 0.0,
+   "recon_sum_nov26": 0.0041
+  },
+  {
+   "sym": "ETH",
+   "n": 1092,
+   "corr": 0.7638,
+   "mae_bp": 0.3277,
+   "bias_bp": -0.0389,
+   "sum_true": 0.025,
+   "sum_rec": 0.0208,
+   "sign_agree": 0.8168,
+   "stored_vs_fn_maxdiff": 0.0,
+   "recon_sum_nov26": 0.0014
+  },
+  {
+   "sym": "SOL",
+   "n": 1092,
+   "corr": 0.8927,
+   "mae_bp": 0.3133,
+   "bias_bp": -0.02,
+   "sum_true": -0.0033,
+   "sum_rec": -0.0054,
+   "sign_agree": 0.8379,
+   "stored_vs_fn_maxdiff": 0.0,
+   "recon_sum_nov26": 0.0011
+  },
+  {
+   "sym": "XRP",
+   "n": 1092,
+   "corr": 0.829,
+   "mae_bp": 0.3216,
+   "bias_bp": -0.0115,
+   "sum_true": 0.0013,
+   "sum_rec": 0.0001,
+   "sign_agree": 0.8278,
+   "stored_vs_fn_maxdiff": 0.0,
+   "recon_sum_nov26": 0.0026
+  },
+  {
+   "sym": "DOGE",
+   "n": 1092,
+   "corr": 0.7793,
+   "mae_bp": 0.317,
+   "bias_bp": -0.0261,
+   "sum_true": 0.0308,
+   "sum_rec": 0.028,
+   "sign_agree": 0.8123,
+   "stored_vs_fn_maxdiff": 0.0,
+   "recon_sum_nov26": 0.0009
+  },
+  {
+   "sym": "BNB",
+   "n": 1092,
+   "corr": 0.5922,
+   "mae_bp": 0.795,
+   "bias_bp": 0.7789,
+   "sum_true": 0.0251,
+   "sum_rec": 0.1102,
+   "sign_agree": 0.4277,
+   "stored_vs_fn_maxdiff": 0.0,
+   "recon_sum_nov26": 0.0086
+  },
+  {
+   "sym": "ADA",
+   "n": 1092,
+   "corr": 0.744,
+   "mae_bp": 0.4737,
+   "bias_bp": -0.0567,
+   "sum_true": 0.0196,
+   "sum_rec": 0.0134,
+   "sign_agree": 0.7967,
+   "stored_vs_fn_maxdiff": 0.0,
+   "recon_sum_nov26": -0.0027
+  },
+  {
+   "sym": "AVAX",
+   "n": 1092,
+   "corr": 0.7534,
+   "mae_bp": 0.6118,
+   "bias_bp": -0.0985,
+   "sum_true": -0.002,
+   "sum_rec": -0.0127,
+   "sign_agree": 0.7802,
+   "stored_vs_fn_maxdiff": 0.0,
+   "recon_sum_nov26": -0.003
+  },
+  {
+   "sym": "LINK",
+   "n": 1092,
+   "corr": 0.5329,
+   "mae_bp": 0.5194,
+   "bias_bp": -0.1351,
+   "sum_true": 0.0462,
+   "sum_rec": 0.0314,
+   "sign_agree": 0.7573,
+   "stored_vs_fn_maxdiff": 0.0,
+   "recon_sum_nov26": 0.0012
+  },
+  {
+   "sym": "LTC",
+   "n": 1092,
+   "corr": 0.6351,
+   "mae_bp": 0.4129,
+   "bias_bp": -0.0491,
+   "sum_true": 0.0314,
+   "sum_rec": 0.026,
+   "sign_agree": 0.7537,
+   "stored_vs_fn_maxdiff": 0.0,
+   "recon_sum_nov26": 0.0005
+  },
+  {
+   "sym": "TRX",
+   "n": 1092,
+   "corr": 0.9541,
+   "mae_bp": 0.4829,
+   "bias_bp": 0.0232,
+   "sum_true": -0.0867,
+   "sum_rec": -0.0842,
+   "sign_agree": 0.8397,
+   "stored_vs_fn_maxdiff": 0.0,
+   "recon_sum_nov26": -0.0065
+  },
+  {
+   "sym": "DOT",
+   "n": 1092,
+   "corr": 0.8916,
+   "mae_bp": 0.8141,
+   "bias_bp": -0.1622,
+   "sum_true": -0.0488,
+   "sum_rec": -0.0665,
+   "sign_agree": 0.7161,
+   "stored_vs_fn_maxdiff": 0.0,
+   "recon_sum_nov26": -0.0057
+  },
+  {
+   "sym": "BCH",
+   "n": 1092,
+   "corr": 0.8247,
+   "mae_bp": 0.6046,
+   "bias_bp": -0.019,
+   "sum_true": -0.0376,
+   "sum_rec": -0.0397,
+   "sign_agree": 0.7738,
+   "stored_vs_fn_maxdiff": 0.0,
+   "recon_sum_nov26": -0.0058
+  },
+  {
+   "sym": "SUI",
+   "n": 1092,
+   "corr": 0.5939,
+   "mae_bp": 0.4769,
+   "bias_bp": -0.024,
+   "sum_true": 0.0313,
+   "sum_rec": 0.0286,
+   "sign_agree": 0.7491,
+   "stored_vs_fn_maxdiff": 0.0,
+   "recon_sum_nov26": 0.0001
+  },
+  {
+   "sym": "NEAR",
+   "n": 1092,
+   "corr": 0.6174,
+   "mae_bp": 0.5867,
+   "bias_bp": -0.1231,
+   "sum_true": 0.0367,
+   "sum_rec": 0.0233,
+   "sign_agree": 0.7527,
+   "stored_vs_fn_maxdiff": 0.0,
+   "recon_sum_nov26": 0.0036
+  },
+  {
+   "sym": "APT",
+   "n": 1092,
+   "corr": 0.9033,
+   "mae_bp": 0.9375,
+   "bias_bp": 0.0125,
+   "sum_true": -0.1083,
+   "sum_rec": -0.107,
+   "sign_agree": 0.7445,
+   "stored_vs_fn_maxdiff": 0.0,
+   "recon_sum_nov26": -0.0061
+  },
+  {
+   "sym": "ARB",
+   "n": 1092,
+   "corr": 0.4985,
+   "mae_bp": 0.8086,
+   "bias_bp": -0.1533,
+   "sum_true": 0.0186,
+   "sum_rec": 0.0018,
+   "sign_agree": 0.7106,
+   "stored_vs_fn_maxdiff": 0.0,
+   "recon_sum_nov26": -0.0033
+  },
+  {
+   "sym": "OP",
+   "n": 1092,
+   "corr": 0.8022,
+   "mae_bp": 0.8202,
+   "bias_bp": -0.1367,
+   "sum_true": -0.0054,
+   "sum_rec": -0.0203,
+   "sign_agree": 0.7179,
+   "stored_vs_fn_maxdiff": 0.0,
+   "recon_sum_nov26": -0.0063
+  },
+  {
+   "sym": "FIL",
+   "n": 1092,
+   "corr": 0.8897,
+   "mae_bp": 0.7485,
+   "bias_bp": -0.1189,
+   "sum_true": -0.017,
+   "sum_rec": -0.03,
+   "sign_agree": 0.7592,
+   "stored_vs_fn_maxdiff": 0.0,
+   "recon_sum_nov26": 0.0005
+  },
+  {
+   "sym": "ATOM",
+   "n": 1092,
+   "corr": 0.8756,
+   "mae_bp": 0.9567,
+   "bias_bp": -0.0244,
+   "sum_true": -0.1004,
+   "sum_rec": -0.1031,
+   "sign_agree": 0.7344,
+   "stored_vs_fn_maxdiff": 0.0,
+   "recon_sum_nov26": -0.0049
+  }
+ ],
+ "recon_accuracy_median": {
+  "corr": 0.7743571355123442,
+  "mae_bp": 0.5530437347374848,
+  "bias_bp": -0.03248296703296695,
+  "sign_agree": 0.7582417582417582
+ }
+}

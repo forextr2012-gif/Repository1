@@ -1,0 +1,59 @@
+{
+ "inst": "BTC-USDT-SWAP",
+ "n": 1200,
+ "window": [
+  "2026-11-28 20:08:58.650000",
+  "2026-11-28 20:28:57.600000"
+ ],
+ "median_spread_bps": 0.01686071949723776,
+ "obi1_h1s": {
+  "ic": 0.2000733498438383,
+  "fwd_bps_when_obi>0.6": 0.07470811162583252,
+  "fwd_bps_when_obi<-0.6": -0.1474052827693796,
+  "abs_fwd_move_p90_bps": 0.0
+ },
+ "obi5_h1s": {
+  "ic": 0.19814842229991822,
+  "fwd_bps_when_obi>0.6": 0.0749918258337093,
+  "fwd_bps_when_obi<-0.6": -0.13982443965552577,
+  "abs_fwd_move_p90_bps": 0.0
+ },
+ "obi1_h5s": {
+  "ic": 0.3030849101761531,
+  "fwd_bps_when_obi>0.6": 0.2673342238015501,
+  "fwd_bps_when_obi<-0.6": -0.5045152241295348,
+  "abs_fwd_move_p90_bps": 1.1347014594003124
+ },
+ "obi5_h5s": {
+  "ic": 0.3014212310181466,
+  "fwd_bps_when_obi>0.6": 0.2746760946082715,
+  "fwd_bps_when_obi<-0.6": -0.4482793294671939,
+  "abs_fwd_move_p90_bps": 1.1347014594003124
+ },
+ "obi1_h10s": {
+  "ic": 0.3006268691303227,
+  "fwd_bps_when_obi>0.6": 0.42276937166438633,
+  "fwd_bps_when_obi<-0.6": -0.7163124810916751,
+  "abs_fwd_move_p90_bps": 1.4030366473771807
+ },
+ "obi5_h10s": {
+  "ic": 0.2942554706913651,
+  "fwd_bps_when_obi>0.6": 0.4396807925081885,
+  "fwd_bps_when_obi<-0.6": -0.6317738369502769,
+  "abs_fwd_move_p90_bps": 1.4030366473771807
+ },
+ "obi1_h30s": {
+  "ic": 0.1749684964554696,
+  "fwd_bps_when_obi>0.6": 0.46290302796475147,
+  "fwd_bps_when_obi<-0.6": -0.7141335911974935,
+  "abs_fwd_move_p90_bps": 2.2759707225872283
+ },
+ "obi5_h30s": {
+  "ic": 0.15296730868841818,
+  "fwd_bps_when_obi>0.6": 0.5114250543201241,
+  "fwd_bps_when_obi<-0.6": -0.5056400456018513,
+  "abs_fwd_move_p90_bps": 2.2759707225872283
+ },
+ "taker_rt_cost_bps": 10.016860719497238,
+ "verdict": "REJECTED: conditional moves after extreme imbalance (0.51 bps) << taker round-trip cost (10.0 bps)"
+}

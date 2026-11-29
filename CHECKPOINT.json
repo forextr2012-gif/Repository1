@@ -1,0 +1,75 @@
+{
+ "stages": {
+  "download": {
+   "status": "ok",
+   "finished": "2026-11-29T00:00:00Z",
+   "secs": null
+  },
+  "tests": {
+   "status": "ok",
+   "finished": "2026-11-29T00:00:00Z",
+   "secs": null
+  },
+  "funding_carry": {
+   "status": "ok",
+   "finished": "2026-11-29T00:00:00Z",
+   "secs": null
+  },
+  "cross_funding": {
+   "status": "ok",
+   "finished": "2026-11-29T00:00:00Z",
+   "secs": null
+  },
+  "calendar_basis": {
+   "status": "ok",
+   "finished": "2026-11-29T00:00:00Z",
+   "secs": null
+  },
+  "stat_alpha": {
+   "status": "ok",
+   "finished": "2026-11-29T00:00:00Z",
+   "secs": null
+  },
+  "vol_premium": {
+   "status": "ok",
+   "finished": "2026-11-29T00:00:00Z",
+   "secs": null
+  },
+  "live_scan": {
+   "status": "ok",
+   "finished": "2026-11-29T00:00:00Z",
+   "secs": null
+  },
+  "live_scan_summary": {
+   "status": "ok",
+   "finished": "2026-11-29T00:00:00Z",
+   "secs": null
+  },
+  "paper_tick": {
+   "status": "ok",
+   "finished": "2026-11-29T00:00:00Z",
+   "secs": null
+  },
+  "summarize": {
+   "status": "ok",
+   "finished": "2026-11-29T00:00:00Z",
+   "secs": null
+  },
+  "dashboard": {
+   "status": "ok",
+   "finished": "2026-11-29T00:00:00Z",
+   "secs": null
+  }
+ },
+ "session": "1b",
+ "paper_trading": {
+  "state": "results/paper/state.json",
+  "note": "no entries yet: no asset above 10% APR trailing funding"
+ },
+ "next": [
+  "re-verify Nov-2026 Binance funding once archive publishes (download_data.py --refresh-recent)",
+  "run paper_trade.py --loop 900 continuously on a persistent machine",
+  "fix open audit items G4-G11 (bootstrap size, experiment-wide FDR, cost look-aheads)",
+  "maker-side market making with queue model (needs WebSocket L2 recording)"
+ ]
+}

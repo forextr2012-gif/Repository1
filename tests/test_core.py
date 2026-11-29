@@ -113,3 +113,12 @@ def test_chrono_split_order():
     idx = pd.date_range("2024-01-01", "2026-01-01", freq="D")
     a, b = stats.chrono_split(idx, 0.5, 0.25)
     assert idx.min() < a < b < idx.max()
+
+
+def test_constant_notional_resize_audit_g1():
+    """Price doubles: funding must be earned on ~target notional, not on 2x (audit bug G1)."""
+    p = _panel(n=400, drift=np.log(2) / 399, rate=0.0001)
+    r = carry.run(p, np.ones(len(p)), 0.0, lev=2.0, reb_thr=0.10)
+    notional = 1 / 1.5
+    assert r["exposure"][r["exposure"] > 0].max() <= notional * 1.11  # one hourly step past the 10% band before resize
+    assert r["n_rebalance"] >= 6

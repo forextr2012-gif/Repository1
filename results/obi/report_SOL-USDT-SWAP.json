@@ -1,0 +1,59 @@
+{
+ "inst": "SOL-USDT-SWAP",
+ "n": 1200,
+ "window": [
+  "2026-11-28 20:08:58.701000",
+  "2026-11-28 20:28:57.602000"
+ ],
+ "median_spread_bps": 1.4185403220093786,
+ "obi1_h1s": {
+  "ic": 0.20991462770006925,
+  "fwd_bps_when_obi>0.6": 0.21064167925327615,
+  "fwd_bps_when_obi<-0.6": -0.18052141886802023,
+  "abs_fwd_move_p90_bps": 0.0
+ },
+ "obi5_h1s": {
+  "ic": 0.1840958995384892,
+  "fwd_bps_when_obi>0.6": null,
+  "fwd_bps_when_obi<-0.6": null,
+  "abs_fwd_move_p90_bps": 0.0
+ },
+ "obi1_h5s": {
+  "ic": 0.316471585074653,
+  "fwd_bps_when_obi>0.6": 0.5543092765471647,
+  "fwd_bps_when_obi<-0.6": -0.5984619254520811,
+  "abs_fwd_move_p90_bps": 1.4193456816413708
+ },
+ "obi5_h5s": {
+  "ic": 0.2822386995638047,
+  "fwd_bps_when_obi>0.6": null,
+  "fwd_bps_when_obi<-0.6": null,
+  "abs_fwd_move_p90_bps": 1.4193456816413708
+ },
+ "obi1_h10s": {
+  "ic": 0.3424929952726472,
+  "fwd_bps_when_obi>0.6": 0.8092630482573177,
+  "fwd_bps_when_obi<-0.6": -1.1727744024177469,
+  "abs_fwd_move_p90_bps": 2.8359140202205424
+ },
+ "obi5_h10s": {
+  "ic": 0.26818944329520034,
+  "fwd_bps_when_obi>0.6": null,
+  "fwd_bps_when_obi<-0.6": null,
+  "abs_fwd_move_p90_bps": 2.8359140202205424
+ },
+ "obi1_h30s": {
+  "ic": 0.04220853109265946,
+  "fwd_bps_when_obi>0.6": 0.6873997668516759,
+  "fwd_bps_when_obi<-0.6": -0.7734425571300853,
+  "abs_fwd_move_p90_bps": 4.253810705423522
+ },
+ "obi5_h30s": {
+  "ic": -0.05165830326718692,
+  "fwd_bps_when_obi>0.6": null,
+  "fwd_bps_when_obi<-0.6": null,
+  "abs_fwd_move_p90_bps": 4.253810705423522
+ },
+ "taker_rt_cost_bps": 11.41854032200938,
+ "verdict": "REJECTED: conditional moves after extreme imbalance (0.81 bps) << taker round-trip cost (11.4 bps)"
+}
