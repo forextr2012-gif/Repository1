@@ -32,7 +32,7 @@
   "start": "2023-12-01 00:00:00"
  },
  "funding/binance/ADA": {
-  "end": "2026-11-28 00:00:00",
+  "end": "2026-11-29 00:00:00",
   "quality": {
    "abs_rate_gt_1pct": 0,
    "dups": 0,
@@ -40,14 +40,14 @@
    "max_gap": "0 days 08:00:00",
    "modal_step": "0 days 08:00:00",
    "monotonic": true,
-   "nans": 0,
+   "nans": 3198,
    "ok": true
   },
-  "rows": 3280,
+  "rows": 3283,
   "start": "2023-12-01 00:00:00"
  },
  "funding/binance/APT": {
-  "end": "2026-11-28 00:00:00",
+  "end": "2026-11-29 00:00:00",
   "quality": {
    "abs_rate_gt_1pct": 0,
    "dups": 0,
@@ -55,14 +55,14 @@
    "max_gap": "0 days 08:00:00",
    "modal_step": "0 days 08:00:00",
    "monotonic": true,
-   "nans": 0,
+   "nans": 3198,
    "ok": true
   },
-  "rows": 3280,
+  "rows": 3283,
   "start": "2023-12-01 00:00:00"
  },
  "funding/binance/ARB": {
-  "end": "2026-11-28 00:00:00",
+  "end": "2026-11-29 00:00:00",
   "quality": {
    "abs_rate_gt_1pct": 0,
    "dups": 0,
@@ -70,14 +70,14 @@
    "max_gap": "0 days 08:00:00",
    "modal_step": "0 days 08:00:00",
    "monotonic": true,
-   "nans": 0,
+   "nans": 3198,
    "ok": true
   },
-  "rows": 3280,
+  "rows": 3283,
   "start": "2023-12-01 00:00:00"
  },
  "funding/binance/ATOM": {
-  "end": "2026-11-28 00:00:00",
+  "end": "2026-11-29 00:00:00",
   "quality": {
    "abs_rate_gt_1pct": 0,
    "dups": 0,
@@ -85,14 +85,14 @@
    "max_gap": "0 days 08:00:00",
    "modal_step": "0 days 08:00:00",
    "monotonic": true,
-   "nans": 0,
+   "nans": 3198,
    "ok": true
   },
-  "rows": 3280,
+  "rows": 3283,
   "start": "2023-12-01 00:00:00"
  },
  "funding/binance/AVAX": {
-  "end": "2026-11-28 00:00:00",
+  "end": "2026-11-29 00:00:00",
   "quality": {
    "abs_rate_gt_1pct": 0,
    "dups": 0,
@@ -100,14 +100,14 @@
    "max_gap": "0 days 08:00:00",
    "modal_step": "0 days 08:00:00",
    "monotonic": true,
-   "nans": 0,
+   "nans": 3198,
    "ok": true
   },
-  "rows": 3280,
+  "rows": 3283,
   "start": "2023-12-01 00:00:00"
  },
  "funding/binance/BCH": {
-  "end": "2026-11-28 00:00:00",
+  "end": "2026-11-29 00:00:00",
   "quality": {
    "abs_rate_gt_1pct": 0,
    "dups": 0,
@@ -115,14 +115,14 @@
    "max_gap": "0 days 08:00:00",
    "modal_step": "0 days 08:00:00",
    "monotonic": true,
-   "nans": 0,
+   "nans": 3198,
    "ok": true
   },
-  "rows": 3280,
+  "rows": 3283,
   "start": "2023-12-01 00:00:00"
  },
  "funding/binance/BNB": {
-  "end": "2026-11-28 00:00:00",
+  "end": "2026-11-29 00:00:00",
   "quality": {
    "abs_rate_gt_1pct": 0,
    "dups": 0,
@@ -130,14 +130,14 @@
    "max_gap": "0 days 08:00:00",
    "modal_step": "0 days 08:00:00",
    "monotonic": true,
-   "nans": 0,
+   "nans": 3198,
    "ok": true
   },
-  "rows": 3280,
+  "rows": 3283,
   "start": "2023-12-01 00:00:00"
  },
  "funding/binance/BTC": {
-  "end": "2026-11-28 00:00:00",
+  "end": "2026-11-29 00:00:00",
   "quality": {
    "abs_rate_gt_1pct": 0,
    "dups": 0,
@@ -145,14 +145,14 @@
    "max_gap": "0 days 08:00:00",
    "modal_step": "0 days 08:00:00",
    "monotonic": true,
-   "nans": 0,
+   "nans": 3198,
    "ok": true
   },
-  "rows": 3280,
+  "rows": 3283,
   "start": "2023-12-01 00:00:00"
  },
  "funding/binance/DOGE": {
-  "end": "2026-11-28 00:00:00",
+  "end": "2026-11-29 00:00:00",
   "quality": {
    "abs_rate_gt_1pct": 0,
    "dups": 0,
@@ -160,14 +160,14 @@
    "max_gap": "0 days 08:00:00",
    "modal_step": "0 days 08:00:00",
    "monotonic": true,
-   "nans": 0,
+   "nans": 3198,
    "ok": true
   },
-  "rows": 3280,
+  "rows": 3283,
   "start": "2023-12-01 00:00:00"
  },
  "funding/binance/DOT": {
-  "end": "2026-11-28 00:00:00",
+  "end": "2026-11-29 00:00:00",
   "quality": {
    "abs_rate_gt_1pct": 0,
    "dups": 0,
@@ -175,14 +175,14 @@
    "max_gap": "0 days 08:00:00",
    "modal_step": "0 days 08:00:00",
    "monotonic": true,
-   "nans": 0,
+   "nans": 3198,
    "ok": true
   },
-  "rows": 3280,
+  "rows": 3283,
   "start": "2023-12-01 00:00:00"
  },
  "funding/binance/ETH": {
-  "end": "2026-11-28 00:00:00",
+  "end": "2026-11-29 00:00:00",
   "quality": {
    "abs_rate_gt_1pct": 0,
    "dups": 0,
@@ -190,14 +190,14 @@
    "max_gap": "0 days 08:00:00",
    "modal_step": "0 days 08:00:00",
    "monotonic": true,
-   "nans": 0,
+   "nans": 3198,
    "ok": true
   },
-  "rows": 3280,
+  "rows": 3283,
   "start": "2023-12-01 00:00:00"
  },
  "funding/binance/FIL": {
-  "end": "2026-11-28 00:00:00",
+  "end": "2026-11-29 00:00:00",
   "quality": {
    "abs_rate_gt_1pct": 0,
    "dups": 0,
@@ -205,14 +205,14 @@
    "max_gap": "0 days 08:00:00",
    "modal_step": "0 days 08:00:00",
    "monotonic": true,
-   "nans": 0,
+   "nans": 3198,
    "ok": true
   },
-  "rows": 3280,
+  "rows": 3283,
   "start": "2023-12-01 00:00:00"
  },
  "funding/binance/LINK": {
-  "end": "2026-11-28 00:00:00",
+  "end": "2026-11-29 00:00:00",
   "quality": {
    "abs_rate_gt_1pct": 0,
    "dups": 0,
@@ -220,14 +220,14 @@
    "max_gap": "0 days 08:00:00",
    "modal_step": "0 days 08:00:00",
    "monotonic": true,
-   "nans": 0,
+   "nans": 3198,
    "ok": true
   },
-  "rows": 3280,
+  "rows": 3283,
   "start": "2023-12-01 00:00:00"
  },
  "funding/binance/LTC": {
-  "end": "2026-11-28 00:00:00",
+  "end": "2026-11-29 00:00:00",
   "quality": {
    "abs_rate_gt_1pct": 0,
    "dups": 0,
@@ -235,14 +235,14 @@
    "max_gap": "0 days 08:00:00",
    "modal_step": "0 days 08:00:00",
    "monotonic": true,
-   "nans": 0,
+   "nans": 3198,
    "ok": true
   },
-  "rows": 3280,
+  "rows": 3283,
   "start": "2023-12-01 00:00:00"
  },
  "funding/binance/NEAR": {
-  "end": "2026-11-28 00:00:00",
+  "end": "2026-11-29 00:00:00",
   "quality": {
    "abs_rate_gt_1pct": 0,
    "dups": 0,
@@ -250,14 +250,29 @@
    "max_gap": "0 days 08:00:00",
    "modal_step": "0 days 08:00:00",
    "monotonic": true,
-   "nans": 0,
+   "nans": 3198,
    "ok": true
   },
-  "rows": 3280,
+  "rows": 3283,
+  "start": "2023-12-01 00:00:00"
+ },
+ "funding/binance/OP": {
+  "end": "2026-11-29 00:00:00",
+  "quality": {
+   "abs_rate_gt_1pct": 0,
+   "dups": 0,
+   "gaps": 0,
+   "max_gap": "0 days 08:00:00",
+   "modal_step": "0 days 08:00:00",
+   "monotonic": true,
+   "nans": 3198,
+   "ok": true
+  },
+  "rows": 3283,
   "start": "2023-12-01 00:00:00"
  },
  "funding/binance/SOL": {
-  "end": "2026-11-28 00:00:00",
+  "end": "2026-11-29 00:00:00",
   "quality": {
    "abs_rate_gt_1pct": 0,
    "dups": 0,
@@ -265,14 +280,14 @@
    "max_gap": "0 days 08:00:00",
    "modal_step": "0 days 08:00:00",
    "monotonic": true,
-   "nans": 0,
+   "nans": 3198,
    "ok": true
   },
-  "rows": 3280,
+  "rows": 3283,
   "start": "2023-12-01 00:00:00"
  },
  "funding/binance/SUI": {
-  "end": "2026-11-28 00:00:00",
+  "end": "2026-11-29 00:00:00",
   "quality": {
    "abs_rate_gt_1pct": 0,
    "dups": 0,
@@ -280,14 +295,14 @@
    "max_gap": "0 days 08:00:00",
    "modal_step": "0 days 08:00:00",
    "monotonic": true,
-   "nans": 0,
+   "nans": 3198,
    "ok": true
   },
-  "rows": 3280,
+  "rows": 3283,
   "start": "2023-12-01 00:00:00"
  },
  "funding/binance/TRX": {
-  "end": "2026-11-28 00:00:00",
+  "end": "2026-11-29 00:00:00",
   "quality": {
    "abs_rate_gt_1pct": 0,
    "dups": 0,
@@ -295,14 +310,14 @@
    "max_gap": "0 days 08:00:00",
    "modal_step": "0 days 08:00:00",
    "monotonic": true,
-   "nans": 0,
+   "nans": 3198,
    "ok": true
   },
-  "rows": 3280,
+  "rows": 3283,
   "start": "2023-12-01 00:00:00"
  },
  "funding/binance/XRP": {
-  "end": "2026-11-28 00:00:00",
+  "end": "2026-11-29 00:00:00",
   "quality": {
    "abs_rate_gt_1pct": 0,
    "dups": 0,
@@ -310,10 +325,10 @@
    "max_gap": "0 days 08:00:00",
    "modal_step": "0 days 08:00:00",
    "monotonic": true,
-   "nans": 0,
+   "nans": 3198,
    "ok": true
   },
-  "rows": 3280,
+  "rows": 3283,
   "start": "2023-12-01 00:00:00"
  },
  "funding/bitget/ADA": {
@@ -3525,18 +3540,18 @@
   "end": "2024-10-25 00:00:00",
   "expiry": "2024-10-25 08:00:00",
   "quality": {
-   "abs_ret_gt_25pct": 1,
+   "abs_ret_gt_25pct": 0,
    "dups": 0,
    "gaps": 0,
    "max_gap": "0 days 01:00:00",
    "modal_step": "0 days 01:00:00",
    "monotonic": true,
    "nans": 0,
-   "nonpos_px": 1,
-   "ok": false
+   "nonpos_px": 0,
+   "ok": true
   },
-  "rows": 1337,
-  "start": "2024-08-30 08:00:00"
+  "rows": 1336,
+  "start": "2024-08-30 09:00:00"
  },
  "kline_1h/deribit_fut/ETH-25SEP26": {
   "end": "2026-09-25 00:00:00",
@@ -3712,18 +3727,18 @@
   "end": "2026-02-27 00:00:00",
   "expiry": "2026-02-27 08:00:00",
   "quality": {
-   "abs_ret_gt_25pct": 1,
+   "abs_ret_gt_25pct": 0,
    "dups": 0,
    "gaps": 0,
    "max_gap": "0 days 01:00:00",
    "modal_step": "0 days 01:00:00",
    "monotonic": true,
    "nans": 0,
-   "nonpos_px": 1,
-   "ok": false
+   "nonpos_px": 0,
+   "ok": true
   },
-  "rows": 1505,
-  "start": "2025-12-26 08:00:00"
+  "rows": 1504,
+  "start": "2025-12-26 09:00:00"
  },
  "kline_1h/deribit_fut/ETH-27JUN25": {
   "end": "2025-06-27 00:00:00",
@@ -4471,15 +4486,14 @@
  "premium_1h/binance/ADA": {
   "end": "2026-11-27 23:00:00",
   "quality": {
-   "abs_ret_gt_25pct": 2957,
+   "abs_premium_gt_1pct": 0,
    "dups": 0,
    "gaps": 1,
    "max_gap": "1 days 01:00:00",
    "modal_step": "0 days 01:00:00",
    "monotonic": true,
    "nans": 0,
-   "nonpos_px": 22061,
-   "ok": false
+   "ok": true
   },
   "rows": 26208,
   "start": "2023-12-01 00:00:00"
@@ -4487,15 +4501,14 @@
  "premium_1h/binance/APT": {
   "end": "2026-11-27 23:00:00",
   "quality": {
-   "abs_ret_gt_25pct": 3667,
+   "abs_premium_gt_1pct": 3,
    "dups": 0,
    "gaps": 1,
    "max_gap": "1 days 01:00:00",
    "modal_step": "0 days 01:00:00",
    "monotonic": true,
    "nans": 0,
-   "nonpos_px": 21063,
-   "ok": false
+   "ok": true
   },
   "rows": 26208,
   "start": "2023-12-01 00:00:00"
@@ -4503,15 +4516,14 @@
  "premium_1h/binance/ARB": {
   "end": "2026-11-27 23:00:00",
   "quality": {
-   "abs_ret_gt_25pct": 3020,
+   "abs_premium_gt_1pct": 0,
    "dups": 0,
    "gaps": 1,
    "max_gap": "1 days 01:00:00",
    "modal_step": "0 days 01:00:00",
    "monotonic": true,
    "nans": 0,
-   "nonpos_px": 21440,
-   "ok": false
+   "ok": true
   },
   "rows": 26208,
   "start": "2023-12-01 00:00:00"
@@ -4519,15 +4531,14 @@
  "premium_1h/binance/ATOM": {
   "end": "2026-11-27 23:00:00",
   "quality": {
-   "abs_ret_gt_25pct": 2048,
+   "abs_premium_gt_1pct": 0,
    "dups": 0,
    "gaps": 1,
    "max_gap": "1 days 01:00:00",
    "modal_step": "0 days 01:00:00",
    "monotonic": true,
    "nans": 0,
-   "nonpos_px": 23257,
-   "ok": false
+   "ok": true
   },
   "rows": 26208,
   "start": "2023-12-01 00:00:00"
@@ -4535,15 +4546,14 @@
  "premium_1h/binance/AVAX": {
   "end": "2026-11-27 23:00:00",
   "quality": {
-   "abs_ret_gt_25pct": 2928,
+   "abs_premium_gt_1pct": 0,
    "dups": 0,
    "gaps": 1,
    "max_gap": "1 days 01:00:00",
    "modal_step": "0 days 01:00:00",
    "monotonic": true,
    "nans": 0,
-   "nonpos_px": 21721,
-   "ok": false
+   "ok": true
   },
   "rows": 26208,
   "start": "2023-12-01 00:00:00"
@@ -4551,15 +4561,14 @@
  "premium_1h/binance/BCH": {
   "end": "2026-11-27 23:00:00",
   "quality": {
-   "abs_ret_gt_25pct": 1943,
+   "abs_premium_gt_1pct": 0,
    "dups": 0,
    "gaps": 1,
    "max_gap": "1 days 01:00:00",
    "modal_step": "0 days 01:00:00",
    "monotonic": true,
    "nans": 0,
-   "nonpos_px": 23771,
-   "ok": false
+   "ok": true
   },
   "rows": 26208,
   "start": "2023-12-01 00:00:00"
@@ -4567,15 +4576,14 @@
  "premium_1h/binance/BNB": {
   "end": "2026-11-27 23:00:00",
   "quality": {
-   "abs_ret_gt_25pct": 7945,
+   "abs_premium_gt_1pct": 2,
    "dups": 0,
    "gaps": 1,
    "max_gap": "1 days 01:00:00",
    "modal_step": "0 days 01:00:00",
    "monotonic": true,
    "nans": 0,
-   "nonpos_px": 10313,
-   "ok": false
+   "ok": true
   },
   "rows": 26208,
   "start": "2023-12-01 00:00:00"
@@ -4583,15 +4591,14 @@
  "premium_1h/binance/BTC": {
   "end": "2026-11-27 23:00:00",
   "quality": {
-   "abs_ret_gt_25pct": 1669,
+   "abs_premium_gt_1pct": 0,
    "dups": 0,
    "gaps": 1,
    "max_gap": "1 days 01:00:00",
    "modal_step": "0 days 01:00:00",
    "monotonic": true,
    "nans": 0,
-   "nonpos_px": 22082,
-   "ok": false
+   "ok": true
   },
   "rows": 26208,
   "start": "2023-12-01 00:00:00"
@@ -4599,15 +4606,14 @@
  "premium_1h/binance/DOGE": {
   "end": "2026-11-27 23:00:00",
   "quality": {
-   "abs_ret_gt_25pct": 2915,
+   "abs_premium_gt_1pct": 0,
    "dups": 0,
    "gaps": 1,
    "max_gap": "1 days 01:00:00",
    "modal_step": "0 days 01:00:00",
    "monotonic": true,
    "nans": 0,
-   "nonpos_px": 21655,
-   "ok": false
+   "ok": true
   },
   "rows": 26208,
   "start": "2023-12-01 00:00:00"
@@ -4615,15 +4621,14 @@
  "premium_1h/binance/DOT": {
   "end": "2026-11-27 23:00:00",
   "quality": {
-   "abs_ret_gt_25pct": 2854,
+   "abs_premium_gt_1pct": 0,
    "dups": 0,
    "gaps": 1,
    "max_gap": "1 days 01:00:00",
    "modal_step": "0 days 01:00:00",
    "monotonic": true,
    "nans": 0,
-   "nonpos_px": 22199,
-   "ok": false
+   "ok": true
   },
   "rows": 26208,
   "start": "2023-12-01 00:00:00"
@@ -4631,15 +4636,14 @@
  "premium_1h/binance/ETH": {
   "end": "2026-11-27 23:00:00",
   "quality": {
-   "abs_ret_gt_25pct": 1796,
+   "abs_premium_gt_1pct": 0,
    "dups": 0,
    "gaps": 1,
    "max_gap": "1 days 01:00:00",
    "modal_step": "0 days 01:00:00",
    "monotonic": true,
    "nans": 0,
-   "nonpos_px": 21990,
-   "ok": false
+   "ok": true
   },
   "rows": 26208,
   "start": "2023-12-01 00:00:00"
@@ -4647,15 +4651,14 @@
  "premium_1h/binance/FIL": {
   "end": "2026-11-27 23:00:00",
   "quality": {
-   "abs_ret_gt_25pct": 3336,
+   "abs_premium_gt_1pct": 5,
    "dups": 0,
    "gaps": 1,
    "max_gap": "1 days 01:00:00",
    "modal_step": "0 days 01:00:00",
    "monotonic": true,
    "nans": 0,
-   "nonpos_px": 21559,
-   "ok": false
+   "ok": true
   },
   "rows": 26208,
   "start": "2023-12-01 00:00:00"
@@ -4663,15 +4666,14 @@
  "premium_1h/binance/LINK": {
   "end": "2026-11-27 23:00:00",
   "quality": {
-   "abs_ret_gt_25pct": 3294,
+   "abs_premium_gt_1pct": 0,
    "dups": 0,
    "gaps": 1,
    "max_gap": "1 days 01:00:00",
    "modal_step": "0 days 01:00:00",
    "monotonic": true,
    "nans": 0,
-   "nonpos_px": 21216,
-   "ok": false
+   "ok": true
   },
   "rows": 26208,
   "start": "2023-12-01 00:00:00"
@@ -4679,15 +4681,14 @@
  "premium_1h/binance/LTC": {
   "end": "2026-11-27 23:00:00",
   "quality": {
-   "abs_ret_gt_25pct": 2604,
+   "abs_premium_gt_1pct": 0,
    "dups": 0,
    "gaps": 1,
    "max_gap": "1 days 01:00:00",
    "modal_step": "0 days 01:00:00",
    "monotonic": true,
    "nans": 0,
-   "nonpos_px": 22094,
-   "ok": false
+   "ok": true
   },
   "rows": 26208,
   "start": "2023-12-01 00:00:00"
@@ -4695,15 +4696,14 @@
  "premium_1h/binance/NEAR": {
   "end": "2026-11-27 23:00:00",
   "quality": {
-   "abs_ret_gt_25pct": 3009,
+   "abs_premium_gt_1pct": 0,
    "dups": 0,
    "gaps": 1,
    "max_gap": "1 days 01:00:00",
    "modal_step": "0 days 01:00:00",
    "monotonic": true,
    "nans": 0,
-   "nonpos_px": 22184,
-   "ok": false
+   "ok": true
   },
   "rows": 26208,
   "start": "2023-12-01 00:00:00"
@@ -4711,15 +4711,14 @@
  "premium_1h/binance/OP": {
   "end": "2026-11-27 23:00:00",
   "quality": {
-   "abs_ret_gt_25pct": 3857,
+   "abs_premium_gt_1pct": 0,
    "dups": 0,
    "gaps": 1,
    "max_gap": "1 days 01:00:00",
    "modal_step": "0 days 01:00:00",
    "monotonic": true,
    "nans": 0,
-   "nonpos_px": 20312,
-   "ok": false
+   "ok": true
   },
   "rows": 26208,
   "start": "2023-12-01 00:00:00"
@@ -4727,15 +4726,14 @@
  "premium_1h/binance/SOL": {
   "end": "2026-11-27 23:00:00",
   "quality": {
-   "abs_ret_gt_25pct": 2190,
+   "abs_premium_gt_1pct": 0,
    "dups": 0,
    "gaps": 1,
    "max_gap": "1 days 01:00:00",
    "modal_step": "0 days 01:00:00",
    "monotonic": true,
    "nans": 0,
-   "nonpos_px": 22038,
-   "ok": false
+   "ok": true
   },
   "rows": 26208,
   "start": "2023-12-01 00:00:00"
@@ -4743,15 +4741,14 @@
  "premium_1h/binance/SUI": {
   "end": "2026-11-27 23:00:00",
   "quality": {
-   "abs_ret_gt_25pct": 2910,
+   "abs_premium_gt_1pct": 0,
    "dups": 0,
    "gaps": 1,
    "max_gap": "1 days 01:00:00",
    "modal_step": "0 days 01:00:00",
    "monotonic": true,
    "nans": 0,
-   "nonpos_px": 21679,
-   "ok": false
+   "ok": true
   },
   "rows": 26208,
   "start": "2023-12-01 00:00:00"
@@ -4759,15 +4756,14 @@
  "premium_1h/binance/TRX": {
   "end": "2026-11-27 23:00:00",
   "quality": {
-   "abs_ret_gt_25pct": 2458,
+   "abs_premium_gt_1pct": 0,
    "dups": 0,
    "gaps": 1,
    "max_gap": "1 days 01:00:00",
    "modal_step": "0 days 01:00:00",
    "monotonic": true,
    "nans": 0,
-   "nonpos_px": 22743,
-   "ok": false
+   "ok": true
   },
   "rows": 26208,
   "start": "2023-12-01 00:00:00"
@@ -4775,15 +4771,14 @@
  "premium_1h/binance/XRP": {
   "end": "2026-11-27 23:00:00",
   "quality": {
-   "abs_ret_gt_25pct": 2651,
+   "abs_premium_gt_1pct": 0,
    "dups": 0,
    "gaps": 1,
    "max_gap": "1 days 01:00:00",
    "modal_step": "0 days 01:00:00",
    "monotonic": true,
    "nans": 0,
-   "nonpos_px": 21846,
-   "ok": false
+   "ok": true
   },
   "rows": 26208,
   "start": "2023-12-01 00:00:00"

@@ -9,6 +9,7 @@ import io
 import zipfile
 from datetime import date, timedelta
 
+import numpy as np
 import pandas as pd
 
 from qal.core import ROOT, get_logger
@@ -132,3 +133,26 @@ def reconstruct_funding_from_premium(premium_1h: pd.DataFrame, interval_h: int =
     f = w + (interest - w).clip(-clamp, clamp)
     f = f.clip(-cap, cap)
     return pd.DataFrame({"ts": w.index, "rate": f.values, "interval_h": interval_h, "reconstructed": True})
+
+
+def calibrate_reconstruction(true_f: pd.DataFrame, rec_all: pd.DataFrame, t_start: pd.Timestamp,
+                             fit_days: int = 90) -> tuple[pd.DataFrame, dict]:
+    """Audit fix G7: causal per-symbol INTERCEPT-ONLY bias correction of reconstructed funding.
+
+    rec_all : reconstruction covering BOTH the fit window and the target period.
+    t_start : first settlement with no published true value.
+    bias = mean(true - rec) over the `fit_days` of true settlements strictly before t_start (all public at
+    that time); applied as rec + bias for ts >= t_start. Chosen over a full linear fit and a significance-
+    gated shift by out-of-sample testing on Jun-Oct 2026 (scripts/check_reconstruction.py): total monthly-
+    sum error 1227 bps raw -> 909 intercept-only (linear fit: 1328, gated: 1026); BNB 326 -> 49 bps."""
+    hist = true_f[(true_f.ts < t_start) & (true_f.ts >= t_start - pd.Timedelta(days=fit_days))]
+    m = hist.merge(rec_all[["ts", "rate"]], on="ts", suffixes=("", "_rec"))
+    out = rec_all[rec_all.ts >= t_start].copy()
+    out["rate_raw"] = out["rate"]
+    if len(m) < 30:
+        return out, {"applied": False, "reason": "insufficient calibration history", "n_fit": int(len(m))}
+    resid = m["rate"] - m["rate_rec"]
+    bias = float(resid.mean())
+    out["rate"] = out["rate"] + bias
+    return out, {"applied": True, "bias_per_settlement": bias, "bias_se": float(resid.std() / np.sqrt(len(m))),
+                 "n_fit": int(len(m)), "corr_fit": float(np.corrcoef(m["rate"], m["rate_rec"])[0, 1])}

@@ -206,3 +206,22 @@ I tried **6 pre-specified causal variants**. The trailing 30-day APR uses only s
 - Live fee tiers and spreads.
 - The OKX live paper-fill cost (0.31%).
 - Hyperliquid leg prices: there are no Hyperliquid candles, so basis risk on that leg cannot be measured.
+
+## 7. Remediation status (added by the research team, 2026-11-29; not part of the independent audit)
+
+| ID | Status | What changed | Evidence |
+|---|---|---|---|
+| G1 | Fixed | Carry kernel resizes both legs to target notional when drift > 10%, charging the traded quantity | `tests/test_core.py::test_constant_notional_resize_audit_g1` |
+| G2 | Fixed | Calendar-basis entries require a traded (volume > 0), positive-price futures bar | `scripts/research_calendar_basis.py` |
+| G3 | Fixed | DVOL strike lagged one day | `scripts/research_vol_premium.py` |
+| G4 | Fixed | Primary test is a batch-means t-test of mean excess over rf (10 batches, t₉). Monte-Carlo size under AR(1) ρ=0.3, n=275: old percentile bootstrap 8.7%, null-centred bootstrap 8.6%, HAC 7.8%, **batch means 5.7%** (2,000 reps). Bootstrap and HAC kept as diagnostics | `scripts/check_test_size.py`, `results/test_size_check.txt`, `tests/test_audit_fixes.py` |
+| G5 | Fixed | rf charged only on deployed capital (idle earns rf); excess return and CI are primary; rf-Sharpe suppressed below 0.5% annual vol; arithmetic annualisation and additive drawdown (P&L is non-compounding); explicit ruin flag | `qal/validation/stats.py`, tests |
+| G6 | Fixed | Experiment-wide Holm (FWER) and BH (FDR) across all strategies with an OOS test; Holm < 0.05 required for promotion; unlogged looks listed | `results/multiple_testing.json`, `scripts/summarize.py` |
+| G7 | Fixed (partly) | Causal intercept-only bias correction, chosen out of sample over a linear fit and a gated shift: total monthly-sum error 1227 → 909 bps, BNB 326 → 49 bps. Per-symbol reliability flag from past OOS error (APT, ARB, BCH, DOT, OP unreliable). It is still an approximation; replace with the official archive | `scripts/check_reconstruction.py`, `results/reconstruction_check.csv`, `results/reconstruction_reliability.json` |
+| G8 | Fixed | Stat-alpha costs use trailing 90-day ADV up to t (1% impact fallback before 24h of history); `portfolio.run` accepts time-varying costs | `tests/test_audit_fixes.py::test_g8_*` |
+| G9 | Fixed | No backward fill in carry cost inputs; conservative defaults until history exists | `tests/test_audit_fixes.py::test_g9_*` |
+| G10 | Fixed | Walk-forward re-runs stitched per-hour targets through the kernel, so switching pays real costs (21 switches); positions open at end of data pay an exit cost | `tests/test_audit_fixes.py::test_g10_*` |
+| G11 | Fixed | Quality checks are dataset-aware (premium index is signed); zero-price Deribit listing bars dropped at ingestion and in the two stored contracts; all 303 datasets pass | `qal/data/store.py`, `tests/test_audit_fixes.py::test_g11_*` |
+| Other | Fixed | DSR uses the empirical dispersion of trial Sharpes (carry train DSR ≈ 1.0 → ≈ 0); vol-study capital buffer is causal (expanding prior-worst); calendar stress and holdout use one shared window; `interval_h` verified (all 20 contracts on 8h throughout per the archive) | |
+
+**No out-of-sample verdict changed** after these fixes. The audit's conclusion stands: no strategy beats the risk-free rate.

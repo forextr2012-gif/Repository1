@@ -73,6 +73,19 @@ It **confirmed every out-of-sample rejection** and reproduced the numbers exactl
 The auditor also tried 6 causal concentrated-carry variants (e.g. BTC+ETH only). None beat 4% rf in the holdout (best 1.74%).
 Zero-cost holdout carry is only +0.30%/yr, so **fee reduction alone cannot rescue carry in the current regime.**
 
+## Session 1c, 2026-11-29: remaining audit items G4–G11 fixed
+All open audit items are fixed with regression tests (27 tests pass). See the remediation table in `reports/VALIDATION_AUDIT.md` §7.
+- **Statistics:** the primary p-value is now a size-validated batch-means test of excess return over rf (5.7% size at nominal 5%
+  vs 8.7% before). rf is charged only on deployed capital. Holm (FWER) and BH (FDR) are applied across all 14 strategies with an OOS test.
+  P&L is treated as non-compounding (arithmetic annual return, additive drawdown, ruin flag). DSR uses the empirical dispersion of trial Sharpes.
+- **Look-aheads removed:** stat-alpha cost ADV (now trailing), carry cost bfill, vol-study capital buffer.
+- **Walk-forward** now pays the cost of switching variants (21 switches) and of the terminal exit.
+- **Reconstruction:** causal intercept-only calibration (OOS error −26%; BNB 326 → 49 bps) plus a per-symbol reliability flag.
+  Screen now: BTC 0.471% (brief 0.472%), BNB 0.252% (0.216%), XRP 0.318% (0.411%), SOL 0.157% (0.222%), DOGE 0.154% (0.279%), ETH 0.108% (0.186%).
+- **Results (OOS excess over rf on deployed capital):** carry WF −0.09%/yr; CEX/HL funding −0.03 to +0.07%/yr (p 0.33–0.65);
+  Deribit ETH carry −0.08%/yr; all stat-alpha families −15 to −105%/yr. Experiment-wide Holm p = 1.0 for every strategy.
+  **No verdict changed.**
+
 ## Next steps (priority order)
 1. **Funding regime monitor**: the carry edge is regime-dependent (2024: ~10%/yr). Run `paper_trade.py --loop 900`
    continuously; it enters automatically if trailing funding exceeds 10% APR. Re-run `research_funding_carry.py` monthly.

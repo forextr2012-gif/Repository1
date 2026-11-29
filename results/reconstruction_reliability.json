@@ -1,0 +1,82 @@
+{
+ "ADA": {
+  "oos_rel_err": 0.3444534250737971,
+  "reliable": true
+ },
+ "APT": {
+  "oos_rel_err": 1.5126810578512977,
+  "reliable": false
+ },
+ "ARB": {
+  "oos_rel_err": 2.063537569205161,
+  "reliable": false
+ },
+ "ATOM": {
+  "oos_rel_err": 0.4370421367006611,
+  "reliable": true
+ },
+ "AVAX": {
+  "oos_rel_err": 0.3939680017717317,
+  "reliable": true
+ },
+ "BCH": {
+  "oos_rel_err": 0.5749956492856146,
+  "reliable": false
+ },
+ "BNB": {
+  "oos_rel_err": 0.30250055317690006,
+  "reliable": true
+ },
+ "BTC": {
+  "oos_rel_err": 0.06646037510711889,
+  "reliable": true
+ },
+ "DOGE": {
+  "oos_rel_err": 0.1548837415406197,
+  "reliable": true
+ },
+ "DOT": {
+  "oos_rel_err": 0.6520830153864277,
+  "reliable": false
+ },
+ "ETH": {
+  "oos_rel_err": 0.14721331395012116,
+  "reliable": true
+ },
+ "FIL": {
+  "oos_rel_err": 0.40867100698361164,
+  "reliable": true
+ },
+ "LINK": {
+  "oos_rel_err": 0.24297077343366758,
+  "reliable": true
+ },
+ "LTC": {
+  "oos_rel_err": 0.1749073560879128,
+  "reliable": true
+ },
+ "NEAR": {
+  "oos_rel_err": 0.27991033284453243,
+  "reliable": true
+ },
+ "OP": {
+  "oos_rel_err": 0.6964561290342052,
+  "reliable": false
+ },
+ "SOL": {
+  "oos_rel_err": 0.21084626563884956,
+  "reliable": true
+ },
+ "SUI": {
+  "oos_rel_err": 0.17462425305189624,
+  "reliable": true
+ },
+ "TRX": {
+  "oos_rel_err": 0.03518927921710745,
+  "reliable": true
+ },
+ "XRP": {
+  "oos_rel_err": 0.098387540151275,
+  "reliable": true
+ }
+}

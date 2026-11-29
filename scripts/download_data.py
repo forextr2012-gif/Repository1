@@ -13,7 +13,7 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from qal.core import CFG, get_logger  # noqa: E402
+from qal.core import CFG, ROOT, get_logger  # noqa: E402
 from qal.data import binance_vision as bv, store, venues as v  # noqa: E402
 
 log = get_logger("download")
@@ -37,15 +37,21 @@ def job(name, fn, dataset, venue, sym, refresh=False):
 
 
 def binance_funding_full(sym):
+    """True settlements from the monthly archive; the in-progress month is reconstructed from the premium
+    index, then bias-corrected causally (audit G7) and flagged reconstructed=True / recon_reliable."""
+    import json
     f = bv.funding_rates(f"{sym}USDT", START, END)
-    # in-progress month: reconstruct from premium index (flagged), validated in tests
     last = f.ts.max() if len(f) else pd.Timestamp(START)
-    prem = bv.klines(f"{sym}USDT", "1h", str((last - pd.Timedelta(days=2)).date()), END, kind="premiumIndexKlines")
+    prem = bv.klines(f"{sym}USDT", "1h", str((last - pd.Timedelta(days=95)).date()), END, kind="premiumIndexKlines")
     if len(prem):
         ih = int(f.interval_h.iloc[-1]) if len(f) else 8
-        rec = bv.reconstruct_funding_from_premium(prem, interval_h=ih)
-        rec = rec[rec.ts > last]
-        f = pd.concat([f.assign(reconstructed=False), rec], ignore_index=True)
+        rec_all = bv.reconstruct_funding_from_premium(prem, interval_h=ih)
+        rec, diag = bv.calibrate_reconstruction(f, rec_all, last + pd.Timedelta(hours=1))
+        relp = ROOT / "results" / "reconstruction_reliability.json"
+        rel = json.loads(relp.read_text()).get(sym, {}).get("reliable", True) if relp.exists() else True
+        rec["recon_reliable"] = rel
+        log.info(f"{sym} reconstruction calibration: {diag}, reliable={rel}")
+        f = pd.concat([f.assign(reconstructed=False, recon_reliable=True), rec], ignore_index=True)
     return f
 
 

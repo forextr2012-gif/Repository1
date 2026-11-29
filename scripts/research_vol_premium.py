@@ -66,13 +66,17 @@ def main():
         # using only the TRAIN half to avoid look-ahead.
         m = df.iloc[::30].copy()
         half = m.index[len(m) // 2]
-        cap_per_vega = 3 * max(-m.loc[m.index < half, "pnl_vega"].min(), 10.0)
-        m["ret"] = m.pnl_vega / cap_per_vega
+        # causal capital buffer: at each entry, 3x the worst loss among PRIOR months whose 30-day outcome
+        # was already realised (entries are 30 days apart, so month i-1 is known at entry i); floor 10 pts.
+        prior_worst = (-m.pnl_vega).cummax().shift(1).fillna(0.0)
+        m["cap_per_vega"] = 3 * prior_worst.clip(lower=10.0)
+        m["ret"] = m.pnl_vega / m.cap_per_vega
+        cap_per_vega = float(m.cap_per_vega.iloc[-1])
         lo, hi, p = stats.bootstrap_ci(m.ret, lambda x: x.mean(), block=3, n_boot=3000)
         s = stats.summarize(m.ret, 12, 0.04, block=3, n_boot=2000)
         tr = m[m.index < half].ret; ho = m[m.index >= half].ret
         rep = {"n_months": len(m), "mean_vrp_vol_pts": float(df.vrp.mean()), "share_vrp_pos": float((df.vrp > 0).mean()),
-               "mean_pnl_vega_after_cost": float(m.pnl_vega.mean()), "capital_per_vega": cap_per_vega,
+               "mean_pnl_vega_after_cost": float(m.pnl_vega.mean()), "capital_per_vega_latest": cap_per_vega, "capital_rule": "causal expanding 3x prior worst month",
                "summary": s, "first_half": stats.summarize(tr, 12, 0.04, block=3, n_boot=1000),
                "second_half": stats.summarize(ho, 12, 0.04, block=3, n_boot=1000),
                "worst_months": m.nsmallest(3, "ret")[["iv", "rv_fwd", "ret"]].reset_index().astype(str).to_dict("records"),

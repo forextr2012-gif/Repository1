@@ -46,10 +46,11 @@ python -m qal.dashboard.build             # rebuild reports/dashboard.html
 | `reports/VALIDATION_AUDIT.md` | *Independent Validation agent*: written by a separately run LLM subagent that audited the code and results |
 
 ### Promotion rule (all required)
-1. Out-of-sample (holdout or walk-forward) net annual return above the 4% risk-free rate.
-2. Block-bootstrap p(mean ≤ 0) < 0.05.
-3. Still above the risk-free rate at 1.5× costs.
-4. Deflated Sharpe > 0.95 given the number of trials in the family.
+1. Out-of-sample (holdout or walk-forward) mean excess return over the 4% risk-free rate > 0, with rf charged only on deployed capital.
+2. Batch-means p(excess ≤ 0) < 0.05 (size-validated: `scripts/check_test_size.py`).
+3. That p-value survives an experiment-wide Holm correction across all strategies (BH q-values reported too).
+4. Excess still > 0 at 1.5× costs, no ruin (cumulative loss ≥ committed capital).
+5. Deflated Sharpe > 0.95 given the family's trial count and empirical trial-Sharpe dispersion.
 
 ### Operating modes and the LIVE safeguard
 `assert_mode("LIVE_TRADING")` raises unless **all three** conditions hold: `live_trading.enabled=true` in config,

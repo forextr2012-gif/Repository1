@@ -107,7 +107,10 @@ def main():
             d = pd.concat([carry.daily(r["pnl"][(r["pnl"].index >= a) & (r["pnl"].index < b)]).rename(s)
                            for s, r in res.items()], axis=1).fillna(0)
             port = d.mean(axis=1)
-            out = stats.summarize(port, 365, RF, n_boot=500)
+            dep = pd.concat([r["exposure"][(r["exposure"].index >= a) & (r["exposure"].index < b)].gt(0)
+                             .astype(float).resample("1D").mean().rename(s) for s, r in res.items()], axis=1)
+            dep = dep.reindex(port.index).fillna(0).mean(axis=1)  # rf charged only on deployed capital
+            out = stats.summarize(port, 365, RF, n_boot=500, deployed=dep)
             out["funding_pnl"] = np.mean([r["funding"][(r["funding"].index >= a) & (r["funding"].index < b)].sum() for r in res.values()])
             out["basis_pnl"] = np.mean([r["basis"][(r["basis"].index >= a) & (r["basis"].index < b)].sum() for r in res.values()])
             out["cost"] = np.mean([r["cost"][(r["cost"].index >= a) & (r["cost"].index < b)].sum() for r in res.values()])
@@ -120,7 +123,8 @@ def main():
             tr, _ = ev(res, t0, t_tr)
             registry.log_experiment(f"xfund_{va}_{vb}", "cross_funding", "hysteresis",
                                     dict(k=k, e_in=e_in, eo=eo), "train", tr, n_trials)
-            rows.append(dict(k=k, e_in=e_in, eo=eo, sharpe=tr["sharpe"], ann=tr["ann_return"], cost=tr["cost"],
+            rows.append(dict(k=k, e_in=e_in, eo=eo, sharpe=tr["excess_ann"] / tr["ann_vol"] if tr["ann_vol"] > 0 else np.nan,
+                             ann=tr["ann_return"], cost=tr["cost"],
                              trades=tr["trades"], res=res))
         tab = pd.DataFrame(rows).sort_values("sharpe", ascending=False)
         b = tab.iloc[0]
@@ -136,15 +140,16 @@ def main():
         for m in CFG["costs"]["stress_multipliers"]:
             rr = run(int(b.k), float(b.e_in), float(b.eo), mult=m)
             s, _ = ev(rr, t_va, t1)
-            rep["stress_holdout"][str(m)] = {"ann_return": s["ann_return"], "sharpe": s["sharpe"]}
+            rep["stress_holdout"][str(m)] = {"ann_return": s["ann_return"], "excess_ann": s["excess_ann"],
+                                             "sharpe": s["sharpe"]}
         report["pairs"][f"{va}_{vb}"] = rep
         print(f"\n### {va} vs {vb}: assets={len(panels)} period {t0.date()}..{t1.date()} best={rep['best']} "
               f"flag_basis_understated={rep['basis_risk_understated']}")
         for sp in ["train", "valid", "holdout"]:
             r = rep[sp]
-            print(f"  {sp:8s} ann={r['ann_return']:.2%} sharpe={r['sharpe']:.2f} mdd={r['max_dd']:.2%} "
+            print(f"  {sp:8s} ann={r['ann_return']:.2%} excess={r['excess_ann']:+.2%} dep={r['deployed_mean']:.0%} mdd={r['max_dd']:.2%} "
                   f"fund={r['funding_pnl']:.4f} basis={r['basis_pnl']:.4f} cost={r['cost']:.4f} trades={r['trades']} "
-                  f"p={r['p_mean_le_0']:.3f}")
+                  f"p_ex={r['p_excess']:.3f}")
         print("  stress:", json.dumps(rep["stress_holdout"]))
     (OUT / "report.json").write_text(json.dumps(report, indent=1, default=float))
     return report

@@ -2,7 +2,9 @@
 
 W[t]: target weights decided with information up to and including t (gross <= 1 of committed capital).
 Return over (t, t+1]: sum_i W[t,i] * (R[t+1,i] - FR[t+1,i])   (long pays positive funding)
-Cost at t: sum_i |W[t,i] - Wdrift[t,i]| * c_i     (c = one-way cost fraction per asset)
+Cost at t: sum_i |W[t,i] - Wdrift[t,i]| * c[t,i]   (one-way cost fraction; a per-asset Series, or a
+DataFrame of time-varying, causally-estimated costs aligned to R)
+Gross[t+1] = sum_i |W[t,i]|: fraction of capital deployed over (t, t+1] (used to charge rf only on deployed capital).
 """
 from __future__ import annotations
 
@@ -10,22 +12,26 @@ import numpy as np
 import pandas as pd
 
 
-def run(W: pd.DataFrame, R: pd.DataFrame, FR: pd.DataFrame | None, cost: pd.Series | float) -> dict:
+def run(W: pd.DataFrame, R: pd.DataFrame, FR: pd.DataFrame | None, cost) -> dict:
     W = W.reindex_like(R).fillna(0.0)
     FR = (FR.reindex_like(R).fillna(0.0) if FR is not None else R * 0)
-    c = cost if isinstance(cost, pd.Series) else pd.Series(cost, R.columns)
+    if isinstance(cost, pd.DataFrame):
+        C = cost.reindex(index=R.index, columns=R.columns).ffill().to_numpy()
+    else:
+        c = cost if isinstance(cost, pd.Series) else pd.Series(cost, R.columns)
+        C = np.broadcast_to(c.reindex(R.columns).to_numpy(), R.shape)
     w = W.to_numpy()
     r = R.fillna(0.0).to_numpy()
     fr = FR.to_numpy()
     n, m = w.shape
-    pnl_px = np.zeros(n); pnl_f = np.zeros(n); tc = np.zeros(n); turn = np.zeros(n)
+    pnl_px = np.zeros(n); pnl_f = np.zeros(n); tc = np.zeros(n); turn = np.zeros(n); gross = np.zeros(n)
     prev = np.zeros(m)
-    cv = c.reindex(R.columns).to_numpy()
     for t in range(n):
         dw = np.abs(w[t] - prev)
-        tc[t] = (dw * cv).sum()
+        tc[t] = np.nansum(dw * C[t])
         turn[t] = dw.sum()
         if t + 1 < n:
+            gross[t + 1] = min(np.abs(w[t]).sum(), 1.0)
             pnl_px[t + 1] = (w[t] * r[t + 1]).sum()
             pnl_f[t + 1] = -(w[t] * fr[t + 1]).sum()
             g = 1 + (w[t] * r[t + 1]).sum()
@@ -33,7 +39,7 @@ def run(W: pd.DataFrame, R: pd.DataFrame, FR: pd.DataFrame | None, cost: pd.Seri
     idx = R.index
     net = pnl_px + pnl_f - tc
     return {"net": pd.Series(net, idx), "price": pd.Series(pnl_px, idx), "funding": pd.Series(pnl_f, idx),
-            "cost": pd.Series(tc, idx), "turnover": pd.Series(turn, idx)}
+            "cost": pd.Series(tc, idx), "turnover": pd.Series(turn, idx), "gross": pd.Series(gross, idx)}
 
 
 def xs_rank_weights(signal: pd.DataFrame, frac: float = 0.2, rebalance_every: int = 1) -> pd.DataFrame:

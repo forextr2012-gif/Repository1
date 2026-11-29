@@ -51,58 +51,79 @@ def load_panel():
     return P, FR, QV
 
 
-def costs(QV, mult=1.0):
-    adv = QV.tail(24 * 90).sum() / 90
+def costs(QV, mult=1.0) -> pd.DataFrame:
+    """Hourly, CAUSAL one-way cost per asset (audit fix G8: was full-sample last-90d ADV = look-ahead).
+    ADV = trailing 90 days of quote volume up to t (scaled by days actually observed). Before 24h of
+    history the impact term falls back to 1% (no trading can look cheap without data)."""
+    win = QV.rolling(24 * 90, min_periods=24)
+    adv = win.sum() / (win.count() / 24)
     hs = pd.Series({s: 0.3e-4 if s in ("BTC", "ETH") else 1.0e-4 for s in QV.columns})
-    impact = 0.7 * 0.03 * np.sqrt(50_000 / adv.clip(lower=1))  # $50k per name
-    return mult * (0.0005 + hs + impact + 0.3e-4)
+    impact = (0.7 * 0.03 * np.sqrt(50_000 / adv.clip(lower=1))).fillna(0.01).clip(upper=0.01)  # $50k per name
+    return mult * (impact.add(hs, axis=1) + 0.0005 + 0.3e-4)
 
 
-def split_eval(net: pd.Series, t_tr, t_va, ppy):
+SPLIT_END_PAD = pd.Timedelta(days=1)
+
+
+def split_eval(net: pd.Series, t_tr, t_va, ppy, deployed: pd.Series | None = None):
     out = {}
-    for sp, (a, b) in {"train": (net.index.min(), t_tr), "valid": (t_tr, t_va), "holdout": (t_va, net.index.max() + pd.Timedelta(hours=1))}.items():
-        out[sp] = stats.summarize(net[(net.index >= a) & (net.index < b)], ppy, RF, n_boot=500)
+    for sp, (a, b) in {"train": (net.index.min(), t_tr), "valid": (t_tr, t_va), "holdout": (t_va, net.index.max() + SPLIT_END_PAD)}.items():
+        m = (net.index >= a) & (net.index < b)
+        out[sp] = stats.summarize(net[m], ppy, RF, n_boot=500, deployed=None if deployed is None else deployed[m])
     return out
 
 
 def family(name, variants, make_weights, R, FR, c, t_tr, t_va, freq="1D", classification="derivative"):
-    """Run all variants, choose best on TRAIN net Sharpe, report valid/holdout + stress."""
+    """Run all variants, choose best on TRAIN excess Sharpe (rf on deployed capital), report
+    valid/holdout + stress on the SAME holdout window."""
     registry.clear_family(name)
     rows = []
+    to_daily = (lambda x: x.resample("1D").sum())
+    dep_daily = (lambda g: g.resample("1D").mean())
     for prm in variants:
         W = make_weights(**prm)
         res = pf.run(W, R, FR, c)
-        net = res["net"].resample(freq).sum() if freq != "1h" else res["net"]
-        ppy = 365 if freq == "1D" else 365 * 24
-        tr = stats.summarize(net[net.index < t_tr], ppy, RF, n_boot=300)
+        net, dep = to_daily(res["net"]), dep_daily(res["gross"])
+        m = net.index < t_tr
+        ex = net[m] - RF / 365 * dep[m]
+        sr = float(ex.mean() / ex.std()) if ex.std() > 1e-15 else np.nan
+        tr = stats.summarize(net[m], 365, RF, n_boot=300, deployed=dep[m])
         registry.log_experiment(name, name, "grid", prm, "train", tr, len(variants), classification)
-        rows.append((tr.get("sharpe", np.nan), prm, res))
+        rows.append((sr, prm, res))
+    srs = np.array([r[0] for r in rows], dtype=float)
+    sr_std = float(np.nanstd(srs, ddof=1)) if np.isfinite(srs).sum() > 1 else None
     rows.sort(key=lambda x: -np.nan_to_num(x[0], nan=-99))
     best_sr, bprm, res = rows[0]
-    net = res["net"].resample("1D").sum()
-    ev = split_eval(net, t_tr, t_va, 365)
-    ev["train"]["dsr"] = stats.deflated_sharpe(net[net.index < t_tr], len(variants))
+    net, dep = to_daily(res["net"]), dep_daily(res["gross"])
+    ev = split_eval(net, t_tr, t_va, 365, dep)
+    mtr = net.index < t_tr
+    ev["train"]["dsr"] = stats.deflated_sharpe(net[mtr] - RF / 365 * dep[mtr], len(variants), sr_std)
+    ev["train"]["dsr_trial_sr_std"] = sr_std
     for sp in ["valid", "holdout"]:
         registry.log_experiment(name, name, "best", bprm, sp, ev[sp], len(variants), classification)
-    gross = (res["price"] + res["funding"]).resample("1D").sum()
-    ev["gross_full"] = stats.summarize(gross, 365, RF, n_boot=200)
+    gross = to_daily(res["price"] + res["funding"])
+    ev["gross_full"] = stats.summarize(gross, 365, RF, n_boot=200, deployed=dep)
+    mho = (gross.index >= t_va)
+    ev["gross_holdout"] = stats.summarize(gross[mho], 365, RF, n_boot=200, deployed=dep[mho])
     ev["components_full"] = {"price": float(res["price"].sum()), "funding": float(res["funding"].sum()),
                              "cost": float(res["cost"].sum()), "turnover_per_day": float(res["turnover"].resample("1D").sum().mean())}
     ev["stress_holdout"] = {}
-    for m in CFG["costs"]["stress_multipliers"]:
-        cc = c * m
-        r2 = pf.run(make_weights(**bprm), R, FR, cc)["net"].resample("1D").sum()
-        s = stats.summarize(r2[r2.index >= t_va], 365, RF, n_boot=200)
-        ev["stress_holdout"][str(m)] = {"ann_return": s.get("ann_return"), "sharpe": s.get("sharpe")}
+    for mlt in CFG["costs"]["stress_multipliers"]:
+        r2 = pf.run(make_weights(**bprm), R, FR, c * mlt)
+        n2, d2 = to_daily(r2["net"]), dep_daily(r2["gross"])
+        s = split_eval(n2, t_tr, t_va, 365, d2)["holdout"]   # identical window to ev["holdout"]
+        ev["stress_holdout"][str(mlt)] = {"ann_return": s.get("ann_return"), "excess_ann": s.get("excess_ann"),
+                                          "sharpe": s.get("sharpe")}
     ev["best_params"] = bprm
     ev["n_trials"] = len(variants)
     net.to_csv(OUT / f"{name}_daily.csv")
     print(f"\n### {name} best={bprm} trials={len(variants)} comps={ev['components_full']}")
     for sp in ["train", "valid", "holdout"]:
         r = ev[sp]
-        print(f"  {sp:8s} ann={r.get('ann_return', np.nan):.2%} sharpe={r.get('sharpe', np.nan):.2f} "
-              f"mdd={r.get('max_dd', np.nan):.2%} p={r.get('p_mean_le_0', np.nan):.3f}")
-    print(f"  gross_full ann={ev['gross_full'].get('ann_return'):.2%}  DSR(train)={ev['train']['dsr']:.3f}  stress={ev['stress_holdout']}")
+        print(f"  {sp:8s} ann={r.get('ann_return', np.nan):.2%} excess={r.get('excess_ann', np.nan):+.2%} "
+              f"deployed={r.get('deployed_mean', np.nan):.0%} mdd={r.get('max_dd', np.nan):.2%} p_ex={r.get('p_excess', np.nan):.3f}")
+    print(f"  gross_holdout ann={ev['gross_holdout'].get('ann_return'):.2%}  DSR(train)={ev['train']['dsr']:.3f}  "
+          f"stress={ {k: round(v['ann_return'], 4) for k, v in ev['stress_holdout'].items()} }")
     return ev
 
 
@@ -159,7 +180,7 @@ def main():
     t_tr, t_va = stats.chrono_split(idx, 0.5, 0.25)
     c = costs(QV)
     print("panel", P.shape, idx.min(), idx.max(), "split", t_tr, t_va)
-    print("one-way cost bps:", (c * 1e4).round(1).to_dict())
+    print("one-way cost bps (latest, causal):", (c.iloc[-1] * 1e4).round(1).to_dict())
     only = set(sys.argv[1:])
     rp = OUT / "report.json"
     report = json.loads(rp.read_text()) if (only and rp.exists()) else {}
@@ -187,7 +208,7 @@ def main():
     grid_m = [dict(L=L, H=H, frac=f) for L, H, f in itertools.product([7, 14, 30, 60], [1, 7], [0.2, 0.33])]
     grid_r = [dict(L=L, H=H, frac=f) for L, H, f in itertools.product([1, 2, 3, 5], [1, 2], [0.2, 0.33])]
     grid_f = [dict(L=L, H=H, frac=f) for L, H, f in itertools.product([3, 7, 14, 30], [1, 7], [0.2, 0.33])]
-    cd = c
+    cd = c.resample("1D").first()  # value at 00:00 of day D: trailing ADV up to start of D (causal)
     report["xs_momentum"] = fam("xs_momentum", grid_m, mom, Rd, FRd, cd, t_tr, t_va)
     report["xs_reversal"] = fam("xs_reversal", grid_r, rev, Rd, FRd, cd, t_tr, t_va)
     report["xs_funding_carry"] = fam("xs_funding_carry", grid_f, fcarry, Rd, FRd, cd, t_tr, t_va)

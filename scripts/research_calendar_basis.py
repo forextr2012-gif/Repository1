@@ -51,6 +51,7 @@ def download(c):
         expiry = pd.Timestamp(d) + pd.Timedelta(hours=8)
         if store.exists("kline_1h", "deribit_fut", nm):
             df = store.load("kline_1h", "deribit_fut", nm)
+            df = df[(df.close > 0) & (df.open > 0)].reset_index(drop=True)  # audit G11: zero-price listing bars
         else:
             start = str((expiry - pd.Timedelta(days=200)).date())
             end = str(min(expiry, pd.Timestamp("2026-11-28")).date())
@@ -140,13 +141,23 @@ def main():
         rows = []
         idx = grid_idx
         t_tr, t_va = stats.chrono_split(idx, 0.5, 0.25)
+        end = idx.max() + pd.Timedelta(days=1)  # include the final day (terminal exit / MTM)
+        SPLITS = {"train": (idx.min(), t_tr), "valid": (t_tr, t_va), "holdout": (t_va, end)}
+
+        def window(r, a, z, n_boot=500):
+            """Single window definition for every split and every stress run (fixes 1x/1.5x mismatch)."""
+            d_ = carry.daily(r["pnl"])
+            dep_ = r["exposure"].gt(0).astype(float).resample("1D").mean().reindex(d_.index).fillna(0)
+            m_ = (d_.index >= a) & (d_.index < z)
+            return stats.summarize(d_[m_], 365, RF, n_boot=n_boot, deployed=dep_[m_])
+
         for thr, dr in grid:
             r, trades = simulate(thr, dr)
-            d = carry.daily(r["pnl"])
-            tr = stats.summarize(d[d.index < t_tr], 365, RF, n_boot=500)
+            tr = window(r, *SPLITS["train"])
             registry.log_experiment(f"cal_basis_{c}", "calendar_basis", "hold_to_expiry", dict(thr=thr, dte=dr),
                                     "train", tr, n_trials, classification="derivative")
-            rows.append(dict(thr=thr, dte=dr, sharpe=tr.get("sharpe"), ann=tr.get("ann_return"), n_trades=len(trades),
+            sel = tr["excess_ann"] / tr["ann_vol"] if tr.get("ann_vol", 0) > 0 else np.nan
+            rows.append(dict(thr=thr, dte=dr, sharpe=sel, ann=tr.get("ann_return"), n_trades=len(trades),
                              r=r, trades=trades))
         tab = pd.DataFrame(rows).sort_values("sharpe", ascending=False)
         b = tab.iloc[0]
@@ -154,22 +165,22 @@ def main():
         rep = {"best": {"thr": b.thr, "dte": b.dte}, "trades": b.trades,
                "grid": tab.drop(columns=["r", "trades"]).to_dict("records"),
                "basis_obs_mean_by_month": {str(k.date()): float(x) for k, x in bo.mean(axis=1).resample("ME").mean().dropna().items()}}
-        for sp, (a, z) in {"train": (idx.min(), t_tr), "valid": (t_tr, t_va), "holdout": (t_va, idx.max())}.items():
-            rep[sp] = stats.summarize(d[(d.index >= a) & (d.index < z)], 365, RF, n_boot=500)
+        for sp, (a, z) in SPLITS.items():
+            rep[sp] = window(b.r, a, z)
             registry.log_experiment(f"cal_basis_{c}", "calendar_basis", "hold_to_expiry", rep["best"], sp, rep[sp], n_trials)
         rep["stress_holdout"] = {}
         for m in CFG["costs"]["stress_multipliers"]:
             r, _ = simulate(b.thr, b.dte, m)
-            dd = carry.daily(r["pnl"])
-            s = stats.summarize(dd[dd.index >= t_va], 365, RF, n_boot=300)
-            rep["stress_holdout"][str(m)] = {"ann_return": s["ann_return"], "sharpe": s["sharpe"]}
+            s = window(r, *SPLITS["holdout"], n_boot=300)
+            rep["stress_holdout"][str(m)] = {"ann_return": s["ann_return"], "excess_ann": s["excess_ann"],
+                                             "sharpe": s["sharpe"]}
         d.to_csv(OUT / f"{c}_best_daily.csv")
         report[c] = rep
         print(f"### {c} best thr={b.thr} dte={b.dte} trades={len(b.trades)}")
         for sp in ["train", "valid", "holdout"]:
             r = rep[sp]
-            print(f"  {sp:8s} ann={r['ann_return']:.2%} sharpe(rf)={r['sharpe']:.2f} raw={r['sharpe_raw']:.2f} "
-                  f"mdd={r['max_dd']:.2%} p={r['p_mean_le_0']:.3f} tim={(d[(d.index >= a) & (d.index < z)] != 0).mean() if False else ''}")
+            print(f"  {sp:8s} ann={r['ann_return']:.2%} excess={r['excess_ann']:+.2%} dep={r['deployed_mean']:.0%} "
+                  f"raw_sr={r['sharpe_raw']:.2f} mdd={r['max_dd']:.2%} p_ex={r['p_excess']:.3f}")
         print("  stress", rep["stress_holdout"])
         print("  observed mean annualised basis (last 6 months):",
               {k: round(x, 4) for k, x in list(rep["basis_obs_mean_by_month"].items())[-8:]})

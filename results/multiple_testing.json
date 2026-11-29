@@ -1,0 +1,56 @@
+{
+ "n_strategies_with_oos_test": 14,
+ "n_experiments_logged": 243,
+ "unlogged_looks": [
+  "preliminary Oct30-Nov28 funding screen (from brief)",
+  "second look at funding-carry holdout (protocol change, see RESEARCH_LOG)"
+ ],
+ "raw_p": {
+  "spot_perp_funding_carry_binance": 0.9731205506644991,
+  "cross_venue_funding_binance_okx": 0.8505535499592383,
+  "cross_venue_funding_binance_hyperliquid": 0.6476136851657442,
+  "cross_venue_funding_okx_hyperliquid": 0.3287652371498129,
+  "dated_future_cash_carry_BTC_deribit": 1.0,
+  "dated_future_cash_carry_ETH_deribit": 0.5204281952357658,
+  "xs_momentum": 0.7410531912646905,
+  "xs_reversal": 0.9596929339896879,
+  "xs_funding_carry": 0.8614249866320048,
+  "ts_meanrev_1h": 0.902847788220364,
+  "pairs_coint": 0.885079644957185,
+  "lead_lag_btc": 0.994736351502176,
+  "short_variance_BTC": 0.6387649475200863,
+  "short_variance_ETH": 0.7061220198770194
+ },
+ "holm_p": {
+  "cross_venue_funding_okx_hyperliquid": 1.0,
+  "dated_future_cash_carry_ETH_deribit": 1.0,
+  "short_variance_BTC": 1.0,
+  "cross_venue_funding_binance_hyperliquid": 1.0,
+  "short_variance_ETH": 1.0,
+  "xs_momentum": 1.0,
+  "cross_venue_funding_binance_okx": 1.0,
+  "xs_funding_carry": 1.0,
+  "pairs_coint": 1.0,
+  "ts_meanrev_1h": 1.0,
+  "xs_reversal": 1.0,
+  "spot_perp_funding_carry_binance": 1.0,
+  "lead_lag_btc": 1.0,
+  "dated_future_cash_carry_BTC_deribit": 1.0
+ },
+ "bh_q": {
+  "dated_future_cash_carry_BTC_deribit": 1.0,
+  "lead_lag_btc": 1.0,
+  "spot_perp_funding_carry_binance": 1.0,
+  "xs_reversal": 1.0,
+  "ts_meanrev_1h": 1.0,
+  "pairs_coint": 1.0,
+  "xs_funding_carry": 1.0,
+  "cross_venue_funding_binance_okx": 1.0,
+  "xs_momentum": 1.0,
+  "short_variance_ETH": 1.0,
+  "cross_venue_funding_binance_hyperliquid": 1.0,
+  "short_variance_BTC": 1.0,
+  "dated_future_cash_carry_ETH_deribit": 1.0,
+  "cross_venue_funding_okx_hyperliquid": 1.0
+ }
+}

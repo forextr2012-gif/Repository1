@@ -60,6 +60,9 @@ def _kernel(pa, pb, fra, frb, target, cost_side, notional, reb_thr, reb_fixed, m
                 ref = pb[t + 1]
                 n_reb += 1
         pnl[t + 1] += basis[t + 1] + fund[t + 1]
+    # audit fix G10: a position still open at the end of the data pays its exit cost (conservative)
+    if pos != 0.0 and not np.isnan(pb[n - 1]):
+        cost[n - 1] += q * pb[n - 1] * cost_side[n - 1]
     pnl -= cost
     return pnl, fund, basis, cost, expo, n_trades, n_reb, liq
 

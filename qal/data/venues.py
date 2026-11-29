@@ -157,7 +157,9 @@ def deribit_candles(inst: str, start: str, end: str, resolution: str = "60") -> 
         s += step
     if not out:
         return pd.DataFrame()
-    return pd.concat(out).drop_duplicates("ts").sort_values("ts").reset_index(drop=True)
+    df = pd.concat(out).drop_duplicates("ts").sort_values("ts")
+    # audit G11: newly listed contracts emit zero-price placeholder bars -> drop at ingestion
+    return df[(df.close > 0) & (df.open > 0)].reset_index(drop=True)
 
 
 def deribit_book(inst: str, depth: int = 100) -> dict:

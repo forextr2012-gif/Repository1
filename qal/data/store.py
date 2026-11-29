@@ -66,9 +66,26 @@ def quality_report(df: pd.DataFrame, dataset: str) -> dict:
     if "rate" in df:
         r = df.rate.astype(float)
         rep["abs_rate_gt_1pct"] = int((r.abs() > 0.01).sum())
-    if "close" in df:
-        lr = np.log(df.close.astype(float)).diff().abs()
+    # audit G11: premium-index "prices" are signed basis values -> no positivity or log-return checks
+    is_price = "close" in df and not dataset.startswith("premium")
+    if is_price:
+        c = df.close.astype(float)
+        rep["nonpos_px"] = int((c <= 0).sum())
+        lr = np.log(c.where(c > 0)).diff().abs()
         rep["abs_ret_gt_25pct"] = int((lr > 0.25).sum())
-        rep["nonpos_px"] = int((df.close <= 0).sum())
+    elif "close" in df:
+        rep["abs_premium_gt_1pct"] = int((df.close.astype(float).abs() > 0.01).sum())
     rep["ok"] = rep["dups"] == 0 and rep["monotonic"] and rep.get("nonpos_px", 0) == 0
     return rep
+
+
+def refresh_quality() -> dict:
+    """Recompute quality reports for every stored dataset (no network)."""
+    m = load_manifest()
+    for key in list(m):
+        dataset, venue, symbol = key.split("/", 2)
+        df = load(dataset, venue, symbol)
+        if not df.empty:
+            m[key]["quality"] = quality_report(df, dataset)
+    MANIFEST.write_text(json.dumps(m, indent=1, sort_keys=True))
+    return m

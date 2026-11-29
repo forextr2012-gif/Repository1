@@ -1,11 +1,13 @@
 """Consolidate all research reports -> registry strategy table (status + reasons) + ranking.
 
 Promotion rule (all must hold, else REJECTED / DORMANT):
-  1. holdout (or walk-forward OOS) net annual return > risk-free (4%)   [economic significance]
-  2. holdout p(mean <= 0) < 0.05 after block bootstrap                   [statistical significance]
-  3. still > risk-free under 1.5x costs                                  [cost robustness]
-  4. train DSR > 0.95 given number of trials in the family               [multiple testing]
-  5. at least `min_trades` independent trades                            [sample size]
+  1. OOS (holdout or walk-forward) mean EXCESS return over rf > 0, with rf charged only on deployed
+     capital (idle capital assumed to earn rf)                                 [economic significance]
+  2. OOS batch-means p(excess <= 0) < 0.05 (size-validated, audit G4)          [statistical significance]
+  3. the same p-value survives an EXPERIMENT-WIDE Holm correction across every
+     strategy with an OOS test (audit G6); BH-FDR q-values reported alongside  [multiple testing]
+  4. OOS excess still > 0 under 1.5x costs                                      [cost robustness]
+  5. train DSR > 0.95 given the number of trials in the family                  [selection within family]
 """
 from __future__ import annotations
 
@@ -16,6 +18,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from qal import registry  # noqa: E402
 from qal.core import CFG, ROOT  # noqa: E402
+from qal.validation import stats  # noqa: E402
 
 RES = ROOT / "results"
 RF = CFG["validation"]["risk_free_annual"]
@@ -26,16 +29,32 @@ def j(p):
     return json.loads(p.read_text()) if p.exists() else None
 
 
+def _excess(oos: dict) -> float | None:
+    """Annual excess over rf on deployed capital; falls back to ann_return - rf for old-format reports."""
+    if oos is None:
+        return None
+    if isinstance(oos.get("excess_ann"), (int, float)):
+        return oos["excess_ann"]
+    a = oos.get("ann_return")
+    return a - RF * oos.get("deployed_mean", 1.0) if isinstance(a, (int, float)) else None
+
+
 def verdict(oos: dict, stress15: float | None, dsr: float | None, extra_fail: list[str] | None = None):
+    """Per-strategy checks 1, 2, 4, 5. Check 3 (experiment-wide Holm) is applied afterwards in main()."""
     fails = list(extra_fail or [])
-    if oos is None or oos.get("ann_return") is None:
+    ex = _excess(oos)
+    if ex is None:
         return "REJECTED", ["no out-of-sample result"]
-    if not (oos["ann_return"] > RF):
-        fails.append(f"OOS net ann {oos['ann_return']:.2%} <= risk-free {RF:.0%}")
-    if not (oos.get("p_mean_le_0", 1) < 0.05):
-        fails.append(f"OOS p(mean<=0)={oos.get('p_mean_le_0', float('nan')):.2f} >= 0.05")
-    if stress15 is not None and not (stress15 > RF):
-        fails.append(f"1.5x-cost OOS ann {stress15:.2%} <= risk-free")
+    dep = oos.get("deployed_mean", 1.0)
+    if not (ex > 0):
+        fails.append(f"OOS excess over rf {ex:+.2%}/yr (net {oos['ann_return']:.2%}, deployed {dep:.0%}) <= 0")
+    p = oos.get("p_excess", oos.get("p_mean_le_0"))
+    if not (isinstance(p, (int, float)) and p < 0.05):
+        fails.append(f"OOS p(excess<=0)={p if p is None else round(p, 3)} >= 0.05")
+    if oos.get("ruined"):
+        fails.append("RUIN: cumulative OOS loss exceeded committed capital")
+    if stress15 is not None and not (stress15 - RF * dep > 0):
+        fails.append(f"1.5x-cost OOS excess {stress15 - RF * dep:+.2%} <= 0")
     if dsr is not None and not (dsr > 0.95):
         fails.append(f"train DSR {dsr:.2f} <= 0.95")
     return ("VALIDATED" if not fails else "REJECTED"), fails
@@ -98,18 +117,42 @@ def main():
         rows.append((f"order_book_imbalance_{r['inst']}", "microstructure", "derivative (perp)",
                      "REJECTED" if r["verdict"].startswith("REJECTED") else "CANDIDATE", why, {"horizon_s": 10},
                      None, None, {"n": r["n"], "window": r["window"], "ann_return": None}, None))
+    # ---- experiment-wide multiple-testing control (audit G6) ----
+    pvals = {r[0]: r[8].get("p_excess", r[8].get("p_mean_le_0")) for r in rows
+             if isinstance(r[8], dict) and isinstance(r[8].get("p_excess", r[8].get("p_mean_le_0")), (int, float))}
+    holm_p = stats.holm_adjusted(pvals)
+    bh_q = stats.bh_adjusted(pvals)
+    n_exp = registry.n_experiments()
+    out = []
+    for name, fam, cls, st, why, bp, tr, va, ho, stv in rows:
+        if name in holm_p:
+            ho = dict(ho, p_holm=holm_p[name], q_bh=bh_q[name], n_strategies_tested=len(pvals),
+                      n_experiments_total=n_exp)
+            if holm_p[name] >= 0.05:
+                why = why + [f"experiment-wide Holm p={holm_p[name]:.3f} (BH q={bh_q[name]:.3f}, {len(pvals)} strategies)"]
+                if st == "VALIDATED":
+                    st = "REJECTED"
+        out.append((name, fam, cls, st, why, bp, tr, va, ho, stv))
+    rows = out
     for name, fam, cls, st, why, bp, tr, va, ho, stv in rows:
         registry.set_strategy(name, fam, cls, st, " | ".join(why), bp, tr, va, ho, stv)
+    (RES / "multiple_testing.json").write_text(json.dumps(
+        {"n_strategies_with_oos_test": len(pvals), "n_experiments_logged": n_exp,
+         "unlogged_looks": ["preliminary Oct30-Nov28 funding screen (from brief)",
+                            "second look at funding-carry holdout (protocol change, see RESEARCH_LOG)"],
+         "raw_p": pvals, "holm_p": holm_p, "bh_q": bh_q}, indent=1))
     def _oos(s):
         ho = json.loads(s["holdout"]) if s["holdout"] not in (None, "null") else {}
         v = (ho or {}).get("ann_return")
         return v if isinstance(v, (int, float)) else float("-inf")
     ranked = sorted(registry.strategies(), key=lambda s: (s["status"] != "VALIDATED", s["status"] != "DORMANT", -_oos(s)))
-    print(f"{'strategy':45s} {'status':10s} {'OOS ann':>9s}  reason")
+    print(f"{'strategy':42s} {'status':9s} {'OOS ann':>8s} {'excess':>8s} {'p':>6s} {'Holm':>6s}  reason")
     for s in ranked:
         ho = json.loads(s["holdout"]) if s["holdout"] not in (None, "null") else {}
-        a = (ho or {}).get('ann_return')
-        print(f"{s['name']:45s} {s['status']:10s} {(f'{a:.2%}' if isinstance(a, (int, float)) else '—'):>9s}  {s['reason'][:100]}")
+        ho = ho or {}
+        f = lambda v, fmt: (format(v, fmt) if isinstance(v, (int, float)) else "—")
+        print(f"{s['name']:42s} {s['status']:9s} {f(ho.get('ann_return'), '.2%'):>8s} {f(_excess(ho) if ho.get('ann_return') is not None else None, '+.2%'):>8s} "
+              f"{f(ho.get('p_excess', ho.get('p_mean_le_0')), '.3f'):>6s} {f(ho.get('p_holm'), '.3f'):>6s}  {s['reason'][:70]}")
     print("total experiments logged:", registry.n_experiments())
 
 

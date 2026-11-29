@@ -23,7 +23,7 @@ from qal.data import store
 RES = ROOT / "results"
 SERIES = {  # name -> (csv, label, kind)
     "Funding carry — walk-forward OOS": ("funding_carry/walk_forward_daily.csv", "SIM"),
-    "Funding carry — always-on (train-selected)": ("funding_carry/best_daily_full.csv", "SIM"),
+    "Funding carry — best train-selected variant": ("funding_carry/best_daily_full.csv", "SIM"),
     "Cross-venue funding Binance/HL (holdout)": ("cross_funding/binance_hyperliquid_daily_holdout.csv", "SIM"),
     "XS momentum (best on train)": ("stat_alpha/xs_momentum_daily.csv", "SIM"),
     "XS funding factor (best on train)": ("stat_alpha/xs_funding_carry_daily.csv", "SIM"),
@@ -76,16 +76,17 @@ def build() -> Path:
         stv = json.loads(s["stress"]) if s["stress"] not in (None, "null") else {}
         srows.append({"strategy": s["name"], "class": s["classification"], "status": s["status"],
                       "train ann": tr.get("ann_return"), "OOS ann": ho.get("ann_return"),
-                      "OOS Sharpe(rf 4%)": ho.get("sharpe"), "OOS maxDD": ho.get("max_dd"),
-                      "OOS p(mean≤0)": ho.get("p_mean_le_0"),
+                      "OOS excess vs rf": ho.get("excess_ann"), "deployed": ho.get("deployed_mean"),
+                      "OOS maxDD": ho.get("max_dd"), "p(excess≤0)": ho.get("p_excess", ho.get("p_mean_le_0")),
+                      "Holm p": ho.get("p_holm"), "BH q": ho.get("q_bh"),
                       "OOS ann @1.5x cost": (stv.get("1.5") or {}).get("ann_return") if isinstance(stv, dict) else None,
                       "OOS ann @2x cost": (stv.get("2.0") or {}).get("ann_return") if isinstance(stv, dict) else None,
                       "reason": s["reason"]})
     sdf = pd.DataFrame(srows)
-    for c in ["train ann", "OOS ann", "OOS maxDD", "OOS ann @1.5x cost", "OOS ann @2x cost"]:
+    for c in ["train ann", "OOS ann", "OOS excess vs rf", "deployed", "OOS maxDD", "OOS ann @1.5x cost", "OOS ann @2x cost"]:
         if c in sdf:
             sdf[c] = sdf[c].map(lambda x: f"{x:.2%}" if isinstance(x, (int, float)) and x == x else "—")
-    for c in ["OOS Sharpe(rf 4%)", "OOS p(mean≤0)"]:
+    for c in ["p(excess≤0)", "Holm p", "BH q"]:
         if c in sdf:
             sdf[c] = sdf[c].map(lambda x: f"{x:.2f}" if isinstance(x, (int, float)) and x == x else "—")
     counts = sdf.status.value_counts().to_dict() if len(sdf) else {}
@@ -143,7 +144,8 @@ def build() -> Path:
     body = f"""<h1>Quantitative Alpha Lab — Research Dashboard</h1>
 <p style="font-size:12px;color:#666">Built {pd.Timestamp.now('UTC'):%Y-%m-%d %H:%M} UTC · Data labels: <b>OBS</b> live market observation ·
 <b>SIM</b> historical simulation · <b>APPROX</b> model-based approximation · <b>PAPER</b> live paper trading · <b>LIVE</b> real execution (none — LIVE_TRADING disabled)</p>
-<div class="warn">No strategy has passed the promotion rule (OOS net return &gt; 4% risk-free, p&lt;0.05, robust to 1.5× costs, DSR&gt;0.95).
+<div class="warn">No strategy has passed the promotion rule: OOS excess return over the 4% risk-free rate (charged on deployed capital) &gt; 0,
+batch-means p&lt;0.05 surviving an experiment-wide Holm correction, still positive at 1.5× costs, and train DSR&gt;0.95.
 All results below are net of modelled fees, spread, impact, latency and funding.</div>
 <h2>Research status</h2>{''.join(f'<span class="k">{html.escape(k)}: <b>{v}</b></span>' for k, v in counts.items())}
 <span class="k">experiments logged: <b>{registry.n_experiments()}</b></span>

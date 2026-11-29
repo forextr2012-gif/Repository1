@@ -1,0 +1,1 @@
+{'old_percentile': 0.087, 'null_centred_boot': 0.086, 'hac': 0.078, 'batch_means_primary': 0.057} power@0.25sd: 0.859 reps 2000
