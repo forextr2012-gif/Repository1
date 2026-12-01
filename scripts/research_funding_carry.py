@@ -44,8 +44,10 @@ def reproduce_screen():
     rows = []
     for s in ["BTC", "XRP", "DOGE", "SOL", "BNB", "ETH"]:
         f = store.load("funding", "binance", s)
-        w = f[(f.ts >= "2026-10-30") & (f.ts < "2026-11-28 08:00")]
+        w = f[(f.ts >= "2026-10-30") & (f.ts < "2026-11-29")]  # 90 settlements: Oct-30 00:00 .. Nov-28 16:00 UTC
+        brief = {"BTC": 0.471712, "XRP": 0.411073, "DOGE": 0.279220, "SOL": 0.222443, "BNB": 0.216361, "ETH": 0.185602}
         rows.append({"asset": s, "settlements": len(w), "gross_funding_pct": w.rate.sum() * 100,
+                     "brief_pct": brief[s], "diff_bp": (w.rate.sum() * 100 - brief[s]) * 100,
                      "n_reconstructed": int(w.get("reconstructed", pd.Series(False)).astype(bool).sum())})
     df = pd.DataFrame(rows)
     df.to_csv(OUT / "screen_reproduction.csv", index=False)

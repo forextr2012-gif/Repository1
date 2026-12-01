@@ -153,8 +153,8 @@ All results below are net of modelled fees, spread, impact, latency and funding.
 <h2>Cumulative net P&amp;L (fraction of committed capital) [SIM]</h2>{_svg_lines(curves)}
 <h2>Drawdowns [SIM]</h2>{_svg_lines(dds, h=200)}
 <h2>Funding carry: gross vs net decomposition [SIM]</h2>{_table(pd.DataFrame(cost_rows)) if cost_rows else ''}
-<h2>Preliminary screen reproduction (Binance, 2026-10-30 → 11-28) [SIM/reconstructed]</h2>
-<p style="font-size:12px">Nov-2026 settlements are reconstructed from the premium index (Binance REST geo-blocked; monthly archive not yet published). Reconstruction error vs true settlements Aug–Oct: BTC −3%, ETH −3%, XRP −2%, DOGE −5%, SOL −9%, <b>BNB +216% (unreliable)</b>.</p>
+<h2>Preliminary screen reproduction (Binance, 2026-10-30 00:00 → 11-28 16:00 UTC, 90 settlements per asset) [SIM]</h2>
+<p style="font-size:12px">Verified against the official Binance monthly archive (published 2026-12-01). The brief's figures are within 0.2–4.1 bp of the official sums (10.8 bp total over 6 assets). The earlier premium-index reconstruction erred by 3–15 bp after calibration (raw: up to 66 bp for BNB) and has been fully replaced by official data.</p>
 {_table(screen) if len(screen) else ''}
 <h2>Capacity (full period, carry) [SIM]</h2>{_table(cap) if len(cap) else ''}
 <h2>Live arbitrage scans [OBS]</h2>{_table(live_df) if len(live_df) else '<p>No scans.</p>'}

@@ -86,10 +86,30 @@ All open audit items are fixed with regression tests (27 tests pass). See the re
   Deribit ETH carry −0.08%/yr; all stat-alpha families −15 to −105%/yr. Experiment-wide Holm p = 1.0 for every strategy.
   **No verdict changed.**
 
+## Session 1d, 2026-12-01: preliminary screen verified against the official Binance archive
+Binance published the Nov-2026 monthly funding archive. Official sums for the brief's window (Oct 30 00:00 → Nov 28 16:00 UTC,
+90 settlements × 6 assets = 540, matching the brief's count):
+
+| Asset | Official | Brief | Brief − official | Calibrated reconstruction error | Raw reconstruction error |
+|---|---:|---:|---:|---:|---:|
+| BTC | 0.5131% | 0.4717% | −4.1 bp | −4.2 bp | −5.5 bp |
+| XRP | 0.4371% | 0.4111% | −2.6 bp | −11.5 bp | −12.4 bp |
+| DOGE | 0.2936% | 0.2792% | −1.4 bp | −15.2 bp | −17.9 bp |
+| SOL | 0.2208% | 0.2224% | +0.2 bp | −6.1 bp | −8.9 bp |
+| BNB | 0.2224% | 0.2164% | −0.6 bp | +3.4 bp | +65.6 bp |
+| ETH | 0.2041% | 0.1856% | −1.8 bp | −9.7 bp | −10.9 bp |
+
+- **The brief's screen is confirmed** (total |difference| 10.8 bp). Its window is right: shifting by ±1–6 settlements fits worse.
+  The small, mostly negative residual is likely rounding or a slightly different source; it is not a window error.
+- The reconstruction was the weak link: the calibrated version erred by 50 bp in total (raw: 121 bp). The calibration did fix BNB (+66 → +3 bp).
+- All reconstructed rows are replaced by official settlements (0 remain). Funding carry, cross-venue funding and stat-alpha
+  were re-run on fully official data: no verdict changed, and OOS figures moved by ≤ 0.3 pp.
+- The economics stand: one month of gross funding (0.20–0.51%) is about the same as the 0.31% measured round-trip cost.
+
 ## Next steps (priority order)
 1. **Funding regime monitor**: the carry edge is regime-dependent (2024: ~10%/yr). Run `paper_trade.py --loop 900`
    continuously; it enters automatically if trailing funding exceeds 10% APR. Re-run `research_funding_carry.py` monthly.
-2. Re-verify the Nov 2026 Binance screen once the archive is published (`download_data.py --refresh-recent`).
+2. ~~Re-verify the Nov 2026 Binance screen~~ (done 2026-12-01: confirmed within 10.8 bp in total).
 3. (Revised by audit) Cost reduction can NOT rescue carry now (zero-cost holdout +0.3%/yr). Model it only for when funding regimes return: VIP tiers, BNB discount, maker entry on the
    spot leg, and portfolio margin (spot as collateral → notional/committed ≈ 0.9 instead of 0.67). Model each explicitly.
 4. Dated-future basis: alert when Deribit/OKX/Binance quarterly annualised basis exceeds 8%.

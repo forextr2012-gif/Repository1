@@ -11,20 +11,20 @@ The most important finding is about **regime decay**. Funding and basis carry wa
 net, depending on venue and instrument). It collapsed to roughly 0–1%/yr from mid-2025 onward, as perp funding and
 dated-future basis compressed to about the risk-free rate. Even at zero cost, the 2026 holdout carry earns about 0.3%/yr.
 
-## Your preliminary funding screen
-| Asset | Brief (gross, Oct 30 → Nov 28) | Reproduced | Note |
-|---|---:|---:|---|
-| BTC | 0.472% | 0.471% | consistent |
-| XRP | 0.411% | 0.318% | |
-| SOL | 0.222% | 0.157% | |
-| DOGE | 0.279% | 0.154% | |
-| ETH | 0.186% | 0.108% | |
-| BNB | 0.216% | 0.252% | after causal bias correction (raw reconstruction was 0.89%) |
+## Your preliminary funding screen: confirmed against the official archive
+| Asset | Brief (gross, Oct 30 → Nov 28) | Official Binance archive | Difference |
+|---|---:|---:|---:|
+| BTC | 0.472% | 0.513% | 4.1 bp |
+| XRP | 0.411% | 0.437% | 2.6 bp |
+| DOGE | 0.279% | 0.294% | 1.4 bp |
+| SOL | 0.222% | 0.221% | −0.2 bp |
+| BNB | 0.216% | 0.222% | 0.6 bp |
+| ETH | 0.186% | 0.204% | 1.8 bp |
 
-82 of the 88 settlements are reconstructed from the premium index and bias-corrected causally (out-of-sample error −26% vs raw), because Binance REST is geo-blocked here and the
-November archive isn't published yet. Re-verify in early December. Whichever numbers are right, one month of gross
-funding (0.1–0.5%) is about the same as the **measured 0.31% round trip** (live OKX book-walk paper fill). A one-month
-hold is roughly breakeven, and holding longer only helps if funding stays high, which it did not in 2026.
+All 540 settlements are now the official ones (Binance published November's archive on 2026-12-01). Your figures match to within
+4.1 bp per asset; my earlier premium-index reconstruction was the less accurate number. One month of gross funding (0.20–0.51%) is
+about the same as the **measured 0.31% round trip** (a live OKX book-walk paper fill), so a one-month hold roughly breaks even.
+Holding longer only helps if funding stays high, and in 2026 it did not.
 
 ## Strategy ranking (out-of-sample = 2026-02-27 → 2026-11-28 holdout)
 *Excess = return over the 4% risk-free rate, charged only on deployed capital. p = size-validated batch-means test.
@@ -71,7 +71,7 @@ probability and adverse selection. Limitations:
 - Hyperliquid legs use Binance prices, so basis risk is understated.
 - Half-spreads are assumptions validated by live snapshots, not historical quotes.
 - Short volatility is a DVOL variance-swap approximation, not a real options backtest.
-- Binance and Bybit history comes from public archives, because their REST APIs are geo-blocked from the research host.
+- Binance and Bybit history comes from public archives, because their REST APIs are geo-blocked from the research host. All Binance funding used is official (no reconstruction remains).
 - The legacy `~/ai-arb-agent` project was not reachable from the cloud container.
 
 See `RESEARCH_LOG.md`, `reports/VALIDATION_AUDIT.md` and `reports/dashboard.html`.
